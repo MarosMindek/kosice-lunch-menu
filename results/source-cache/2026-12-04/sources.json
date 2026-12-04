@@ -1,10 +1,10 @@
 {
   "date": "2026-12-04",
-  "capturedAt": "2026-12-04T05:57:44.634Z",
+  "capturedAt": "2026-12-04T14:46:57.050Z",
   "sources": {
     "kozlovna": {
       "requestedUrl": "https://kozlovnakosice.sk/#obedove-menu",
-      "capturedAt": "2026-12-04T05:54:12.646Z",
+      "capturedAt": "2026-12-04T14:45:05.269Z",
       "lines": [
         "Preskočiť na hlavný obsah",
         "Zažite autentickú pivovú kultúru v Kozlovni",
@@ -1018,9 +1018,9 @@
     },
     "stara-sypka": {
       "requestedUrl": "https://www.starasypka.sk/sk/",
-      "capturedAt": "2026-12-04T05:54:12.553Z",
+      "capturedAt": "2026-12-04T14:45:05.404Z",
       "pdfText": "Stará sýpka\nD E N N É\nM E N U\n4.12.2026\nZELENINOVÁ S CESTOVINOU\n(0,3L)(1,3)1,50€\nPolievka\nŠpecialita\nDenná ponuka\nVYPRÁŽANÝ SYR S CHRUMKAVÝMI HRANOLKAMI A\nDOMÁCOU TATÁRSKOU OMÁČKOU (150/200G)(1,3,7,10)\n10,20 €\n1 – O B I L N I N Y O B S A H U J Ú C E L E P O K , 2 - K Ô R O V C E , 3 - V A J C I A , 4 - R Y B Y , 5 - A R A Š I D Y ,\n6 - S Ó J O V É Z R N Á , 7 - M L I E K O , 8 - O R E C H Y , 9 - Z E L E R , 1 0 - H O R Č I C A , 1 1 – S E Z A M\nP R I B A L E N Í J E D Á L N A P O Ž I A D A N I E Z Á K A Z N Í K A Ú Č T U J E M E P O P L A T O K 0 , 5 0 €\nBRAVČOVÉ MEDAILÓNKY Z PANENKY NA SLANINKOVEJ\nOMÁČKE, ZAPEKANÉ PUČENÉ ZEMIAKY S CIBUĽKOU\nA BRYNDZOU\n(200/200 G)(7)\n12,90€\nVYPRÁŽANÁ RYBA (TRESKA CHRBÁT), ZEMIAKOVÝ ŠALÁT\n(180/200 G)(1,3,7)\n9,50 €\nKURACÍ STROGANOV, DUSENÁ RYŽA, ZEMIAKOVÉ DUKÁTY,\nDOMÁCA TATÁRSKA OMÁČKA\n(150/100/100 G)(3,7,10)\n8,90 €\nBRAVČOVÝ VRABEC NA DUSENEJ KYSLEJ KAPUSTE, DOMÁCI\nKYSNUTÝ KNEDLÍK\n(150/150/160 G)(1,7)\n9,20 €\n\f",
-      "requestedPdfUrl": "https://www.starasypka.sk/media/object/canva_denne_menu_189.pdf?_menu=1796363652563"
+      "requestedPdfUrl": "https://www.starasypka.sk/media/object/canva_denne_menu_189.pdf?_menu=1796395505414"
     }
   }
 }
