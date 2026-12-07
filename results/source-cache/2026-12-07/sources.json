@@ -1,12 +1,21 @@
 {
   "date": "2026-12-07",
-  "capturedAt": "2026-12-07T09:01:11.367Z",
+  "capturedAt": "2026-12-07T16:59:09.620Z",
   "sources": {
     "kozlovna": {
       "requestedUrl": "https://kozlovnakosice.sk/#obedove-menu",
-      "capturedAt": "2026-12-07T08:57:43.191Z",
+      "capturedAt": "2026-12-07T16:55:31.855Z",
       "lines": [
         "Preskočiť na hlavný obsah",
+        "Ochrana osobných údajov",
+        "Všeobecné vyhlásenie",
+        "Kontakt",
+        "Obedové menu",
+        "Jedálny lístok",
+        "Nápojový lístok",
+        "Galéria",
+        "Rezervácia",
+        "SK",
         "Zažite autentickú pivovú kultúru v Kozlovni",
         "Kvalitné pivo a domáce jedlá každý deň – už od obeda",
         "Rezervácia",
