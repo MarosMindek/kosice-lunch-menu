@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "mode": "dry-run",
-  "startedAt": "2026-12-08T08:57:32.094Z",
+  "startedAt": "2026-12-08T16:38:27.123Z",
   "modelCalls": 0,
   "mailSecretPresent": false,
   "counts": [
@@ -37,7 +37,7 @@
     }
   ],
   "templateVersion": "kosice-lunch-email-v1",
-  "menuDigest": "27babdaf98fc6b8fd7cc2339e257b2219db10ecf5e04c2f35a3b885fae0d188d",
+  "menuDigest": "4c1ca5ad87a972b47ea0ea9d128eb686d98dd8ea5bb34b547f9a162f555d4bae",
   "status": "dry_run_validated",
-  "finishedAt": "2026-12-08T08:59:27.922Z"
+  "finishedAt": "2026-12-08T16:42:10.888Z"
 }
