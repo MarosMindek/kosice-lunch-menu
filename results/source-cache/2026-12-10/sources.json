@@ -1,10 +1,10 @@
 {
   "date": "2026-12-10",
-  "capturedAt": "2026-12-10T09:01:56.785Z",
+  "capturedAt": "2026-12-10T10:15:51.326Z",
   "sources": {
     "kozlovna": {
       "requestedUrl": "https://kozlovnakosice.sk/#obedove-menu",
-      "capturedAt": "2026-12-10T08:58:24.646Z",
+      "capturedAt": "2026-12-10T10:15:50.597Z",
       "lines": [
         "Preskočiť na hlavný obsah",
         "Zažite autentickú pivovú kultúru v Kozlovni",
@@ -1019,11 +1019,79 @@
         "k obedovému menu len za 2,80€"
       ]
     },
+    "bluebell": {
+      "id": "bluebell",
+      "source": {
+        "kind": "verified-image",
+        "url": "https://www.facebook.com/111610103916447?ref=embed_page",
+        "ownerUrl": "https://www.facebook.com/pivarenbluebell/",
+        "identityText": "Piváreň BlueBell",
+        "capturedAt": "2026-12-09T18:59:13.884Z",
+        "imageSha256": "5a690a8fbbd0f9c40abff1421aa149e9e3c4571eb1864bb34b9bf3304b8343e3",
+        "text": "BLUEBELL PIVÁREŇ\nTÝŽDENNÉ MENU\nod 7.12.2026 do 11.12.2026\nod 11:00 do 14:00\nPOLIEVKY\n0,33l Kurací Vývar 1,3,9 2,00€\n0,33l Podľa Dennej Ponuky 2,00€\n0,33l Polievka Samostatne 3,50€\nBIZNIS MENU | 12,90€\nKonfitované Kačacie Stehno s Dusenou Červenou Kapustou / Zemiakové Lokše Opečené na Masle 250/200/150g\nTRADIČNÉ MENU | 8,90€\nBravčová Sekaná s Vajíčkom a Šošovicovým Prívarkom / Barčiansky Chlieb 200/300/80g\nŠPECIÁL MENU 1 | 8,90€\nKurací Stroganov s Basmati Ryžou a Zemiakovými Hranolkami 180/120/120g\nŠPECIÁL MENU 2 | 9,90€\nHovädzie Mäsové Guľky s Paradajkovou Omáčkou / Zemiaková Kaša 180/300g\nOSOBNÝ ODBER: +421 910 613 000",
+        "dateText": "7.12.2026 do 11.12.2026",
+        "validFrom": "2026-12-07",
+        "validTo": "2026-12-11",
+        "verification": "visual-transcription",
+        "origin": "live-facebook-capture",
+        "originalFilename": "gallery-07.jpg",
+        "originalImage": "https://github.com/MarosMindek/kosice-lunch-menu/blob/1f0b56cf2150c9bc52af8f705b990121f8da2fe8/results/bluebell-hires/gallery-07.jpg"
+      },
+      "soups": [
+        {
+          "name": "Kurací Vývar",
+          "price": 2,
+          "sourceText": "0,33l Kurací Vývar 1,3,9 2,00€"
+        },
+        {
+          "name": "Podľa Dennej Ponuky",
+          "price": 2,
+          "sourceText": "0,33l Podľa Dennej Ponuky 2,00€"
+        },
+        {
+          "name": "Polievka Samostatne",
+          "price": 3.5,
+          "sourceText": "0,33l Polievka Samostatne 3,50€"
+        }
+      ],
+      "mains": [
+        {
+          "category": "biznis",
+          "name": "Konfitované Kačacie Stehno s Dusenou Červenou Kapustou / Zemiakové Lokše Opečené na Masle",
+          "price": 12.9,
+          "sourceText": "BIZNIS MENU | 12,90€\nKonfitované Kačacie Stehno s Dusenou Červenou Kapustou / Zemiakové Lokše Opečené na Masle 250/200/150g",
+          "portion": "250/200/150g"
+        },
+        {
+          "category": "tradicne",
+          "name": "Bravčová Sekaná s Vajíčkom a Šošovicovým Prívarkom / Barčiansky Chlieb",
+          "price": 8.9,
+          "sourceText": "TRADIČNÉ MENU | 8,90€\nBravčová Sekaná s Vajíčkom a Šošovicovým Prívarkom / Barčiansky Chlieb 200/300/80g",
+          "portion": "200/300/80g"
+        },
+        {
+          "category": "special-1",
+          "name": "Kurací Stroganov s Basmati Ryžou a Zemiakovými Hranolkami",
+          "price": 8.9,
+          "sourceText": "ŠPECIÁL MENU 1 | 8,90€\nKurací Stroganov s Basmati Ryžou a Zemiakovými Hranolkami 180/120/120g",
+          "portion": "180/120/120g"
+        },
+        {
+          "category": "special-2",
+          "name": "Hovädzie Mäsové Guľky s Paradajkovou Omáčkou / Zemiaková Kaša",
+          "price": 9.9,
+          "sourceText": "ŠPECIÁL MENU 2 | 9,90€\nHovädzie Mäsové Guľky s Paradajkovou Omáčkou / Zemiaková Kaša 180/300g",
+          "portion": "180/300g"
+        }
+      ],
+      "reviewedComplete": true,
+      "needsVisualReview": false
+    },
     "stara-sypka": {
       "requestedUrl": "https://www.starasypka.sk/sk/",
-      "capturedAt": "2026-12-10T08:58:24.832Z",
+      "capturedAt": "2026-12-10T10:15:50.223Z",
       "pdfText": "Stará sýpka\nD E N N É\nM E N U\n10.12.2026\nFALOŠNÁ GULÁŠOVÁ\n(0,3L)(-)1,50€\nPolievka\nŠpecialita\nDenná ponuka\nVYPRÁŽANÝ SYR S CHRUMKAVÝMI HRANOLKAMI A\nDOMÁCOU TATÁRSKOU OMÁČKOU (150/200G)(1,3,7,10)\n10,20 €\n1 – O B I L N I N Y O B S A H U J Ú C E L E P O K , 2 - K Ô R O V C E , 3 - V A J C I A , 4 - R Y B Y , 5 - A R A Š I D Y ,\n6 - S Ó J O V É Z R N Á , 7 - M L I E K O , 8 - O R E C H Y , 9 - Z E L E R , 1 0 - H O R Č I C A , 1 1 – S E Z A M\nP R I B A L E N Í J E D Á L N A P O Ž I A D A N I E Z Á K A Z N Í K A Ú Č T U J E M E P O P L A T O K 0 , 5 0 €\nPOMALY PEČENÉ KAČACIE STEHNO NA DUSENEJ ČERVENEJ KAPUSTE, DOMÁCI\nKYSNUTÝ KNEDLÍK\n(300/150/160 G)(1,3,7)\n13,90€\nPLNENÁ PAPRIKA NA PARADAJKOVEJ OMÁČKE,DOMÁCE KYSNUTÉ KNEDLE\n(200/160 G)(1,3,7)\n8,90 €\nPEČENÉ JAHŇACIE STEHNO NA KYSLEJ KAPUSTE S ÚDENOU SLANINKOU,\nPEČNÝ ZEMIAK\n(150/150/200 G)(-)\n11,90 €\nBRAVČOVÝ GORDON BLUE,PUČENÉ ZEMIAKY S CIBUĽKOU,ZELENINKA\n(150/200 G)(1,3,7)\n8,90 €\nKAPUSTNICA,CHLIEB\n(0,3L)(1,7)3,90€\nZELENINOVO-CUKETOVÉ RISOTTO ARBORIO S PARMEZÁNOM\n(450 G)(7)\n9,20 €\n\f",
-      "requestedPdfUrl": "https://www.starasypka.sk/media/object/canva_denne_menu_192.pdf?_menu=1796893104842"
+      "requestedPdfUrl": "https://www.starasypka.sk/media/object/canva_denne_menu_192.pdf?_menu=1796897750236"
     }
   }
 }
