@@ -20,4 +20,4 @@ Zabudli ste heslo?
 alebo
 Vytvoriť nový účet
 Naskenujte QR kód pomocou fotoaparátu svojho telefónu a zadajte tento kód na prihlásenie sa.
-NBB-SKU-IADT
+WBB-RDH-YFRF

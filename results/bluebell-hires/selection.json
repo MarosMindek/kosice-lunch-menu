@@ -1,28 +1,28 @@
 {
-  "date": "2026-12-09",
-  "capturedAt": "2026-12-09T18:59:14.026Z",
+  "date": "2026-12-10",
+  "capturedAt": "2026-12-10T10:18:53.292Z",
   "status": "needs_visual_review",
   "selected": null,
   "candidates": [],
   "rejected": [
     {
       "file": "gallery-01.jpg",
-      "href": "https://www.facebook.com/photo/?fbid=1912096217083375&set=pcb.1912096427083354&__cft__[0]=AZgEwpqkNvWkDYHwFsvhKL6rkhIrp66ghI2dUbaY8Mhao6z-SaobVsKZfySpm8npmZymco4XWudLqgp3TUITclnTSOMAa9h0Wffwg4MiRLWGJsC9c7w13l00-d4OzpPh4PwC3c_5sko0FyPixwj6pTJ1nbiaRtB3MBQUOjAqA-kw8ClTUpUFY3zCH7I&__tn__=*b0H-R",
+      "href": "https://www.facebook.com/photo/?fbid=1912096217083375&set=pcb.1912096427083354&__cft__[0]=AZiwxVjPSSr0rUAK7scB5sT9owVE85zLj3UmviOdzo_jymIcgfkOzYMdDk6zmqAFtYv2TsVhFzmXnFVlq_jwpqVu6jgMFI_41ylk6hkvEN7garRvHGIRcX2M5p9nQF__rTltocBsrDQnyyMg1pkJm-TfnFhPyu_6wADqnQdaWyRzq_HSGSWBzjmhK54&__tn__=*b0H-R",
       "reason": "ambiguous_or_missing_image_dates, ambiguous_or_missing_image_dates"
     },
     {
       "file": "gallery-02.jpg",
-      "href": "https://www.facebook.com/photo/?fbid=1912096210416709&set=pcb.1912096427083354&__cft__[0]=AZgEwpqkNvWkDYHwFsvhKL6rkhIrp66ghI2dUbaY8Mhao6z-SaobVsKZfySpm8npmZymco4XWudLqgp3TUITclnTSOMAa9h0Wffwg4MiRLWGJsC9c7w13l00-d4OzpPh4PwC3c_5sko0FyPixwj6pTJ1nbiaRtB3MBQUOjAqA-kw8ClTUpUFY3zCH7I&__tn__=*b1H-R",
+      "href": "https://www.facebook.com/photo/?fbid=1912096210416709&set=pcb.1912096427083354&__cft__[0]=AZiwxVjPSSr0rUAK7scB5sT9owVE85zLj3UmviOdzo_jymIcgfkOzYMdDk6zmqAFtYv2TsVhFzmXnFVlq_jwpqVu6jgMFI_41ylk6hkvEN7garRvHGIRcX2M5p9nQF__rTltocBsrDQnyyMg1pkJm-TfnFhPyu_6wADqnQdaWyRzq_HSGSWBzjmhK54&__tn__=*b1H-R",
       "reason": "ambiguous_or_missing_image_dates, ambiguous_or_missing_image_dates"
     },
     {
       "file": "gallery-03.jpg",
-      "href": "https://www.facebook.com/photo/?fbid=1912096207083376&set=pcb.1912096427083354&__cft__[0]=AZgEwpqkNvWkDYHwFsvhKL6rkhIrp66ghI2dUbaY8Mhao6z-SaobVsKZfySpm8npmZymco4XWudLqgp3TUITclnTSOMAa9h0Wffwg4MiRLWGJsC9c7w13l00-d4OzpPh4PwC3c_5sko0FyPixwj6pTJ1nbiaRtB3MBQUOjAqA-kw8ClTUpUFY3zCH7I&__tn__=*b2H-R",
+      "href": "https://www.facebook.com/photo/?fbid=1912096207083376&set=pcb.1912096427083354&__cft__[0]=AZiwxVjPSSr0rUAK7scB5sT9owVE85zLj3UmviOdzo_jymIcgfkOzYMdDk6zmqAFtYv2TsVhFzmXnFVlq_jwpqVu6jgMFI_41ylk6hkvEN7garRvHGIRcX2M5p9nQF__rTltocBsrDQnyyMg1pkJm-TfnFhPyu_6wADqnQdaWyRzq_HSGSWBzjmhK54&__tn__=*b2H-R",
       "reason": "ambiguous_or_missing_image_dates, ambiguous_or_missing_image_dates"
     },
     {
       "file": "gallery-04.jpg",
-      "href": "https://www.facebook.com/photo/?fbid=1912096213750042&set=pcb.1912096427083354&__cft__[0]=AZgEwpqkNvWkDYHwFsvhKL6rkhIrp66ghI2dUbaY8Mhao6z-SaobVsKZfySpm8npmZymco4XWudLqgp3TUITclnTSOMAa9h0Wffwg4MiRLWGJsC9c7w13l00-d4OzpPh4PwC3c_5sko0FyPixwj6pTJ1nbiaRtB3MBQUOjAqA-kw8ClTUpUFY3zCH7I&__tn__=*b3H-R",
+      "href": "https://www.facebook.com/photo/?fbid=1912096213750042&set=pcb.1912096427083354&__cft__[0]=AZiwxVjPSSr0rUAK7scB5sT9owVE85zLj3UmviOdzo_jymIcgfkOzYMdDk6zmqAFtYv2TsVhFzmXnFVlq_jwpqVu6jgMFI_41ylk6hkvEN7garRvHGIRcX2M5p9nQF__rTltocBsrDQnyyMg1pkJm-TfnFhPyu_6wADqnQdaWyRzq_HSGSWBzjmhK54&__tn__=*b3H-R",
       "reason": "ambiguous_or_missing_image_dates, ambiguous_or_missing_image_dates"
     },
     {
@@ -38,7 +38,7 @@
     {
       "file": "gallery-07.jpg",
       "href": "https://www.facebook.com/111610103916447?ref=embed_page",
-      "reason": "ambiguous_or_missing_image_dates, missing_or_duplicate_veggie"
+      "reason": "ambiguous_or_missing_image_dates, missing_or_duplicate_special-2"
     },
     {
       "file": "gallery-08.jpg",
@@ -51,11 +51,11 @@
       "imageFile": "gallery-07.jpg",
       "href": "https://www.facebook.com/111610103916447?ref=embed_page",
       "ownerUrl": "https://www.facebook.com/pivarenbluebell/",
-      "identityText": "Facebook\nPiváreň BlueBell\n2,9 tis. followers\n�unikátna piváreň v centre Košíc� �tradičná kuchyňa v netradičnej podobe� �premiérovo Maso Klouda na východe SR� �rýchla donáška denne 11:00-20:45�\nPiváreň\n·\n€€€\n·\n+421 910 613 000\nFollow\nPiváreň BlueBell\n2d\nTýždňová obedová ponuka od 7.12.2026 do 11.12.2026 ❇️ BIZNIS MENU ➡️ Konfitované Kačacie Stehno s Dusenou Červenou Kapustou / Zemiakové Lokše Opečené na Masle ❇️ TRADIČNÉ MENU ➡️ Bravčová Sekaná s Vajíčkom a Šošovicovým Prívarkom / Barčiansky Chlieb ❇️ ŠPECIÁL MENU 1 ➡️ Kurací Stroganov s Basmati Ryžou a Domácimi Hranolkami ❇️ ŠPECIÁL MENU 2 ➡️ Hovädzie Mäsové Guľky s Paradajkovou Omáčkou / Zemiaková Kaša ❇️ Každý deň od 11:00-14:00 ❇️ ➡️ Objednávky cez Bolt Food Slovensko 🇸🇰 alebo osobne na Bočnej 6 v Košiciach ☎️ +421 910 613 000 ☎️ Tešíme sa na Vás a Prajeme Dobrú Chuť 😊\n4\n0\n0\nPiváreň BlueBell\n2d\n0\n0\n0\nPiváreň BlueBell\nDec 1\n1\n0\n0\nPiváreň BlueBell\nNov 30\n0\n0\n0\nPiváreň BlueBell\nNov 24\nTýždňová obedová ponuka od 23.11.2026 do 27.11.2026 ❇️ BIZNIS MENU ➡️ Hľuzovkové Pappardelle s Pravou Hovädzou Sviečkovicou ❇️ TRADIČNÉ MENU ➡️ Francúzske Zemiaky s Kyslou Smotanou / Kyslé Uhorky ❇️ ŠPECIÁL MENU 1 ➡️ Kurací Stroganov s Basmati Ryžou a Domácimi Hranolkami ❇️ ŠPECIÁL MENU 2 ➡️ Vyprážaný Bravčový Rezeň so Zemiakovým Šalátom ❇️ Každý deň od 11:00-14:00 ❇️ ➡️ Objednávky cez Bolt Food Slovensko 🇸🇰 alebo osobne na Bočnej 6 v Košiciach ☎️ +421 910 613 000 ☎️ Tešíme sa na Vás a Prajeme Dobrú Chuť 😊\n1\n0\n1",
+      "identityText": "Facebook\nPiváreň BlueBell\n2,9 tis. followers\n�unikátna piváreň v centre Košíc� �tradičná kuchyňa v netradičnej podobe� �premiérovo Maso Klouda na východe SR� �rýchla donáška denne 11:00-20:45�\nPiváreň\n·\n€€€\n·\n+421 910 613 000\nFollow\nPiváreň BlueBell\n2d\nTýždňová obedová ponuka od 7.12.2026 do 11.12.2026 ❇️ BIZNIS MENU ➡️ Konfitované Kačacie Stehno s Dusenou Červenou Kapustou / Zemiakové Lokše Opečené na Masle ❇️ TRADIČNÉ MENU ➡️ Bravčová Sekaná s Vajíčkom a Šošovicovým Prívarkom / Barčiansky Chlieb ❇️ ŠPECIÁL MENU 1 ➡️ Kurací Stroganov s Basmati Ryžou a Domácimi Hranolkami ❇️ ŠPECIÁL MENU 2 ➡️ Hovädzie Mäsové Guľky s Paradajkovou Omáčkou / Zemiaková Kaša ❇️ Každý deň od 11:00-14:00 ❇️ ➡️ Objednávky cez Bolt Food Slovensko 🇸🇰 alebo osobne na Bočnej 6 v Košiciach ☎️ +421 910 613 000 ☎️ Tešíme sa na Vás a Prajeme Dobrú Chuť 😊\n5\n0\n0\nPiváreň BlueBell\n3d\n0\n0\n0\nPiváreň BlueBell\nDec 1\n1\n0\n0\nPiváreň BlueBell\nNov 30\n0\n0\n0\nPiváreň BlueBell\nNov 24\nTýždňová obedová ponuka od 23.11.2026 do 27.11.2026 ❇️ BIZNIS MENU ➡️ Hľuzovkové Pappardelle s Pravou Hovädzou Sviečkovicou ❇️ TRADIČNÉ MENU ➡️ Francúzske Zemiaky s Kyslou Smotanou / Kyslé Uhorky ❇️ ŠPECIÁL MENU 1 ➡️ Kurací Stroganov s Basmati Ryžou a Domácimi Hranolkami ❇️ ŠPECIÁL MENU 2 ➡️ Vyprážaný Bravčový Rezeň so Zemiakovým Šalátom ❇️ Každý deň od 11:00-14:00 ❇️ ➡️ Objednávky cez Bolt Food Slovensko 🇸🇰 alebo osobne na Bočnej 6 v Košiciach ☎️ +421 910 613 000 ☎️ Tešíme sa na Vás a Prajeme Dobrú Chuť 😊\n1\n0\n1",
       "imageSha256": "5a690a8fbbd0f9c40abff1421aa149e9e3c4571eb1864bb34b9bf3304b8343e3",
-      "capturedAt": "2026-12-09T18:59:13.884Z",
+      "capturedAt": "2026-12-10T10:18:53.127Z",
       "needsVisualReview": true,
-      "reason": "ambiguous_or_missing_image_dates, missing_or_duplicate_veggie",
+      "reason": "ambiguous_or_missing_image_dates, missing_or_duplicate_special-2",
       "ocrByMode": {
         "6": "~ - ———\n«Dr 0d7.12.2026 4011122026 (AA\nUEBE od 1:00 do 1400, džbánvody\nBUEEELL : a\nPOLIEVKY RATS\n023 Kuri Vývar vv 2,00€\n035l Podľa Dennej Ponuky 2,00€\n0,33] Polievka Samostatne 3,50€.\nBIZNIS MENU | 12,90€\nKonfitované Kačacie Stehno s Dusenou Červenou Kapustou / Zemiakové Lokše Opečené na Masle\n250/200/1509 33x2 ,\nTRADIČNÉ MENU | 8,90€\nBravčová Sekaná sVajčkoma Šašoicovým Paom/ Bariansk Chlieb. 200/300/809 4\nŠPECIÁL MENU 18,90€\nKurací Stroganov s Basmati Ryžou a Zemiakovými Hranolkami 180/120/1209 >.\nŠPECIÁL MENU | 9,50€\nHovädzie Mäsové Guľky s Paradajkovou Omáčkou / Zemiaková Kaša 180/3009 >\nOSOBNÝ ODBER: +421310613000\n",
         "11": "a\n\nTÝŽDENNÉ MENU\n\n0d7.12.2026 do 11.12.2026\n\nVyšvár krnenu\n\n4):\n\nod 1:00 do 140,\n\ndibánvody\n\nBLUEBELL\n\nrr\n\nsdtrónom\n\nGRÁTIS\n\nPOLIEVKY\n\n0351 Kurací Vývar v» 2,00€\n\n(0331 Fodľa Dennej Ponuky 2,00€\n\n0,51 Polievka Samostatne 3,50€\n\nBIZNIS MENU | 12,90€\n\nKonfitováné Kačacie Stehno s Dusenou Červenou Kapustou / Zemiakové Lokše Opečené ná Masle\n\n25020071509\n\nTRADIČNÉ MENU | 8,90€\n\nBačová Slaná Vajkoma Šokoorým Param / Banky Chleb 200/300/809 we\n\nSPECIAL MENU 1 [8,50€\n\nKurací Stroganov s BasmatiRyžoua Zemiakovými ranolkami. 180/120/120g\n\nŠPECIÁL MENU | 9,50€\n\nHorde Mäsové Guľky s Pradajkovou Omáčkou / Zemiaková aša: 180/3009\n\nOSOBNÝ ODBER: + 421\n\n10613 000,\n"
