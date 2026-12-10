@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
   "mode": "dry-run",
-  "startedAt": "2026-12-10T08:58:18.193Z",
+  "startedAt": "2026-12-10T10:15:46.369Z",
   "modelCalls": 0,
   "mailSecretPresent": false,
   "counts": [
@@ -31,13 +31,13 @@
     },
     {
       "id": "bluebell",
-      "soups": 0,
-      "mains": 0,
+      "soups": 3,
+      "mains": 4,
       "desserts": 0
     }
   ],
   "templateVersion": "kosice-lunch-email-v1",
-  "menuDigest": "480bf6392b622b213f105abc30b22e3764a53174a1a1d6c367644c58e38f5e64",
+  "menuDigest": "cddb759514c71a5aa5603678daaba46ff8333b36c56f6522da5c6221698736e1",
   "status": "dry_run_validated",
-  "finishedAt": "2026-12-10T09:01:56.796Z"
+  "finishedAt": "2026-12-10T10:15:51.341Z"
 }
