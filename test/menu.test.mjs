@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import { BLUEBELL_SOURCE_URL, dateRanges, localDate, discountedCents, unavailableBluebell, validateMenu, displayDate, validateSource } from '../scripts/lib/menu-contract.mjs';
 import { parseBluebell, selectCandidates } from '../scripts/bluebell-select.mjs';
 import { renderEmail, validateBody, dailyThought } from '../scripts/render-email.mjs';
+import { selectBluebellPost } from '../scripts/lib/bluebell-auto.mjs';
 import { publicImageVariants } from '../scripts/lib/facebook-images.mjs';
 import { parseCoolBowling } from '../scripts/lib/normalize-sources.mjs';
 
@@ -214,4 +215,44 @@ test('unproven side dishes, portions and pending image review block sending', ()
   }
   const m = clone(realMenu); m.restaurants[3].needsVisualReview = true;
   assert.throws(() => renderEmail(m, realOptions), /needs visual review/);
+});
+
+test('a four-category flyer validates and a published veggie row cannot be dropped', () => {
+  const text = currentOCR.replace(/VEGGIE MENU[^\n]*\n[^\n]*\n/, '');
+  const four = parseBluebell(text, candidate, capturedAt, options.date);
+  four.reviewedComplete = true;
+  four.needsVisualReview = false;
+  const input = fixture();
+  input.restaurants = input.restaurants.map(r => r.id === 'bluebell' ? four : r);
+  assert.doesNotThrow(() => renderEmail(input, options));
+  four.source.text = currentOCR;
+  assert.throws(() => renderEmail(input, options), /categories/);
+});
+
+test('the December Facebook post renders its four dishes when the flyer cannot be read', () => {
+  const date = '2026-12-10', now = new Date(date + 'T12:00:00Z');
+  const post = JSON.parse(fs.readFileSync(new URL('fixtures/bluebell-december-post.json', import.meta.url)));
+  const select = (...posts) => selectBluebellPost([{posts}], date, now);
+  const menu = select(post, post);
+  assert.deepEqual(menu.mains.map(m => m.category), ['biznis', 'tradicne', 'special-1', 'special-2']);
+  assert.equal(menu.source.url, BLUEBELL_SOURCE_URL + 'posts/1912096427083354/');
+  assert.deepEqual(selectBluebellPost([{candidates: [{...post, source: 'posts'}]}], date, now), menu);
+  const input = fixture(date);
+  input.restaurants = input.restaurants.map(r => r.id === 'bluebell' ? menu : r);
+  const mail = renderEmail(input, {date, now});
+  for (const dish of menu.mains) {
+    assert.ok(mail.html.includes(dish.name));
+    assert.ok(mail.plain.includes(dish.name));
+    assert.ok(!mail.plain.split('DNEŠNÝ VERDIKT')[1].includes(dish.name));
+  }
+  assert.ok(mail.html.includes(menu.source.url));
+  assert.ok(validateBody(mail, input, {date, now}));
+  assert.equal(selectBluebellPost([{posts:[post]}], '2026-12-14', now), null);
+  assert.equal(select({...post, caption: post.caption.replace(/^Piváreň BlueBell/, 'BlueBell Bistro')}), null);
+  assert.equal(select({...post, caption: post.caption.replace('11.12.2026', '25.12.2026')}), null);
+  assert.equal(select({...post, href: 'https://example.com/'}), null);
+  assert.equal(select({...post, capturedAt: '2026-12-12T12:00:00Z'}), null);
+  assert.throws(() => select(post, {...post, caption: post.caption.replace('Kurací Stroganov', 'Kačací Stroganov')}), /conflicting/);
+  menu.mains[0].name = 'Unpublished meal';
+  assert.throws(() => renderEmail(input, {date, now}), /differ/);
 });

@@ -13,7 +13,7 @@ const ctx = await browser.newContext({
 });
 ctx.setDefaultTimeout(3000);
 const ownerUrl = 'https://www.facebook.com/pivarenbluebell/';
-const today = localDate(), seen = new Map(), errors = [], candidates = [];
+const today = localDate(), seen = new Map(), posts = new Map(), errors = [], candidates = [];
 const captureDeadline = Date.now() + 8 * 60_000;
 
 function photoId(href) {
@@ -57,6 +57,20 @@ try {
 
       for (let scroll = 0; scroll < 10; scroll++) {
         await dismiss(p, false);
+        if (['posts', 'page', 'mobile'].includes(source)) {
+          const articles = await p.locator('[role="article"], [data-pagelet*="FeedUnit"]').evaluateAll(nodes =>
+            nodes.map(article => ({
+              caption: article.innerText.slice(0, 5000),
+              href: Array.from(article.querySelectorAll('a[href]'), a => a.href)
+                .find(href => href.includes('/pivarenbluebell/posts/'))
+            })));
+          for (const article of articles) {
+            if (/tyzdnova obedova ponuka/.test(fold(article.caption))) {
+              posts.set(article.caption, {...article, ownerUrl, identityText: identityText.slice(0, 1500),
+                capturedAt: new Date().toISOString()});
+            }
+          }
+        }
         const imgs = await p.locator('img').evaluateAll(xs => xs.flatMap(img => {
           const src = img.currentSrc || img.src || '';
           if (!/fbcdn\.net/i.test(src)) return [];
@@ -112,6 +126,6 @@ try {
   }
 } finally {
   await browser.close();
-  fs.writeFileSync(`${OUT}/metadata.json`, JSON.stringify({ capturedAt: new Date().toISOString(), today, ownerUrl, candidateCount: seen.size, candidates, errors }, null, 2));
+  fs.writeFileSync(`${OUT}/metadata.json`, JSON.stringify({ capturedAt: new Date().toISOString(), today, ownerUrl, candidateCount: seen.size, posts: [...posts.values()], candidates, errors }, null, 2));
 }
 console.log(JSON.stringify({ discovered: seen.size, downloaded: candidates.filter(c => c.saved).length, top: candidates.slice(0, 8).map(c => ({ source: c.source, score: c.score, fbid: c.fbid, saved: c.saved?.file, caption: c.caption?.slice(0, 180) })), errors }));

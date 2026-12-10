@@ -87,6 +87,40 @@ export function bluebellIdentity(source) {
   const identity = fold(source.identityText);
   return officialBluebell(source.ownerUrl || source.url) && /blue\s*bell/.test(identity) && /pivaren|pub/.test(identity) && !/bistro|kaviaren|cafe/.test(identity);
 }
+// A dated, authored Facebook post can list dishes even when the flyer is unreadable.
+export function bluebellPostMenu(source, date, now = new Date()) {
+  if (source.kind !== 'facebook-post' || source.ownerUrl !== BLUEBELL_SOURCE_URL ||
+      !/^https:\/\/www\.facebook\.com\/pivarenbluebell\/(?:posts\/[a-zA-Z0-9]+\/?)?$/.test(source.url) ||
+      !bluebellIdentity(source)) throw Error('bluebell: unconfirmed Facebook post');
+  const captured = new Date(source.capturedAt);
+  if (!Number.isFinite(+captured) || +captured > +now + 300000 || localDate(captured) > date)
+    throw Error('bluebell: invalid post capture time');
+  const lines = source.text.normalize('NFC').split(/\r?\n/).map(line => line.trim()).filter(Boolean);
+  if (!/^pivaren bluebell(?:$| je na mieste pivaren bluebell\.?$)/.test(fold(lines[0])))
+    throw Error('bluebell: unconfirmed post author');
+  const heading = lines.findIndex(line => /^tyzdnova obedova ponuka\b/.test(fold(line)));
+  const ranges = dateRanges(lines[heading]);
+  if (ranges.length !== 1 || dateRanges(source.text).length !== 1) throw Error('bluebell: ambiguous post dates');
+  const [{from, to}] = ranges;
+  if (from > date || to < date || (+new Date(to) - +new Date(from)) > 6 * 86400000)
+    throw Error('bluebell: post outside service week');
+  const end = lines.findIndex((line, i) => i > heading && /^kazdy den od\b/.test(fold(line)));
+  const rows = lines.slice(heading + 1, end);
+  const categories = { 'biznis menu': 'biznis', 'tradicne menu': 'tradicne', 'veggie menu': 'veggie',
+    'special menu 1': 'special-1', 'special menu 2': 'special-2' };
+  const mains = [];
+  for (let i = 0; i < rows.length; i += 2) {
+    const label = fold(rows[i]), name = rows[i + 1];
+    const category = Object.hasOwn(categories, label) && categories[label];
+    if (!category || !name || name.length < 6 || mains.some(m => m.category === category))
+      throw Error('bluebell: unreadable post menu');
+    mains.push({category, name});
+  }
+  if (end < 0 || !mains.length) throw Error('bluebell: incomplete post');
+  return {id: 'bluebell', name: NAMES.bluebell, source, postOnly: true, validFrom: from, validTo: to,
+    soups: [], mains, desserts: [], notes: []};
+}
+
 export function validateSource(source, date, id, now = new Date()) {
   if (!source || !source.url || !source.text?.trim() || !source.dateText?.trim()) throw Error(`${id}: missing source evidence`);
   const u = new URL(source.url);
@@ -135,6 +169,15 @@ export function validateMenu(data, { date = localDate(), now = new Date() } = {}
   const normalizedRestaurants = ORDER.map(id => {
     if (id === 'stara-sypka' && weekday(date) === 1) return { id, name: NAMES[id], closed: true, soups: [], mains: [] };
     const r = restaurants.find(r => r.id === id);
+    if (r?.postOnly === true) {
+      if (id !== 'bluebell' || r.closed || r.unavailable || r.linkOnly || r.reviewedComplete || r.needsVisualReview)
+        throw Error('Invalid BlueBell post fallback');
+      const post = bluebellPostMenu(r.source, date, now);
+      if (JSON.stringify(r.mains) !== JSON.stringify(post.mains) ||
+          [r.soups, r.desserts, r.notes].some(rows => !Array.isArray(rows) || rows.length))
+        throw Error('bluebell: dishes differ from the published post');
+      return post;
+    }
     if (r?.linkOnly === true) {
       if(id!=='stara-sypka'||Object.keys(r).some(k=>!['id','linkOnly','source','soups','mains','desserts','notes'].includes(k))||
           ![r.soups,r.mains,r.desserts,r.notes].every(Array.isArray)||[r.soups,r.mains,r.desserts,r.notes].some(xs=>xs.length)||
@@ -174,8 +217,9 @@ export function validateMenu(data, { date = localDate(), now = new Date() } = {}
     if (!Array.isArray(notes) || notes.some(n => typeof n !== 'string' || !n.trim() || !r.source.text.includes(n))) throw Error(`${id}: unproven menu note`);
     if (id === 'bluebell') {
       if (r.needsVisualReview === true) throw Error('bluebell: image still needs visual review');
-      const expected = ['biznis', 'tradicne', 'veggie', 'special-1', 'special-2'];
-      if (mains.length !== expected.length || !expected.every(x => mains.some(i => i.category === x))) throw Error('bluebell: all five published menu categories required');
+      const expected = ['biznis', 'tradicne', 'special-1', 'special-2'];
+      if (/veggie\s+menu/i.test(r.source.text)) expected.push('veggie');
+      if (mains.length !== expected.length || !expected.every(x => mains.some(i => i.category === x))) throw Error('bluebell: all published menu categories required');
     }
     return { ...r, name: NAMES[id], soups, mains, desserts, notes };
   });
