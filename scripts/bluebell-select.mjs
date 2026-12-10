@@ -14,14 +14,16 @@ export function parseBluebell(text, candidate, capturedAt, date = localDate()) {
   Object.assign(source, { dateText: range.text, validFrom: range.from, validTo: range.to });
   const lines = text.split(/\r?\n/).map(x => x.trim()).filter(Boolean);
   const specs = [['biznis', /^biznis\s+menu/], ['tradicne', /^tradicne\s+menu/], ['veggie', /^veggie\s+menu/], ['special-1', /^special\s+menu\s*1/], ['special-2', /^special\s+menu\s*2/]];
-  const mains = specs.map(([category, pattern]) => {
+  const mains = specs.filter(([category]) => category !== 'veggie' || /veggie\s+menu/i.test(text)).map(([category, pattern]) => {
     const matches = lines.map((x, i) => pattern.test(fold(x)) ? i : -1).filter(i => i >= 0);
     if (matches.length !== 1) throw Error(`missing_or_duplicate_${category}`);
     const start = matches[0], price = lines[start].match(/(\d{1,2}[,.]\d{2})\s*€/);
     if (!price) throw Error(`unreadable_price_${category}`);
     let end = start + 1;
     while (end < lines.length && !/^(?:biznis|tradicne|veggie|special)\s+menu|^osobny|^www\.|^bolt|^\+\s*421/i.test(fold(lines[end]))) end++;
-    const name = lines.slice(start + 1, end).join(' ').replace(/\s+\d{2,3}(?:\s*\/\s*\d{2,3})*\s*g\b.*$/i, '').trim();
+    const dishLines = lines.slice(start + 1, end);
+    if (dishLines.some(line => /€|\bmenu\b/i.test(line))) throw Error('unreadable_menu_boundary');
+    const name = dishLines.join(' ').replace(/\s+\d{2,3}(?:\s*\/\s*\d{2,3})*\s*g\b.*$/i, '').trim();
     if (name.length < 12) throw Error(`unreadable_meal_${category}`);
     return { category, name, price: moneyCents(price[1]) / 100, sourceText: lines.slice(start, end).join('\n') };
   });

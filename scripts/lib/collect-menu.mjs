@@ -3,7 +3,7 @@ import path from 'node:path';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { parsers, fingerprint } from './normalize-sources.mjs';
-import { collectBluebell, validatedBluebellBackup } from './bluebell-auto.mjs';
+import { collectBluebell, selectBluebellPost, validatedBluebellBackup } from './bluebell-auto.mjs';
 import { cachedRestaurant } from './source-cache.mjs';
 import { acceptSypkaImage } from './sypka-image.mjs';
 import { BLUEBELL_SOURCE_URL, unavailableBluebell, validateSource, validateMenu, weekday, sha256, explicitDates } from './menu-contract.mjs';
@@ -124,8 +124,17 @@ export async function collectMenu(date,{out='output/autonomous',onStatus=()=>{}}
         await execute(process.execPath,['scripts/bluebell-hires.mjs'],{timeout:420000,maxBuffer:1024*1024});
         const menu=collectBluebell('output/bluebell-hires',date);sources.bluebell=menu;onStatus({id:'bluebell',status:'validated-live'});return menu;
       } catch(error) {
+        if (/conflict/i.test(error.message) || conflict) throw error;
         const fallback=validatedBluebellBackup(date);
         if(fallback) {sources.bluebell=fallback;onStatus({id:'bluebell',status:'validated-cache-after-live-failure'});return fallback;}
+        const captures = ['output/bluebell-hires/metadata.json', 'results/bluebell-hires/metadata.json']
+          .filter(file => fs.existsSync(file)).map(file => JSON.parse(fs.readFileSync(file, 'utf8')));
+        const post = selectBluebellPost(captures, date);
+        if (post) {
+          sources['bluebell-post'] = post.source;
+          onStatus({id:'bluebell',status:'validated-facebook-post'});
+          return post;
+        }
         throw error;
       }
     } catch(error) {

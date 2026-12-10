@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { parseBluebell } from '../bluebell-select.mjs';
-import { sha256, normalized, validateSource, dateRanges } from './menu-contract.mjs';
+import { sha256, normalized, validateSource, dateRanges, BLUEBELL_SOURCE_URL, bluebellPostMenu } from './menu-contract.mjs';
 const publishedPortion=item=>item.sourceText.match(/(?:^|\s)(\d{2,3}(?:\s*\/\s*\d{2,3})*\s*g)\b/i)?.[1];
 
 export function cleanOCRMenu(menu) {
@@ -65,6 +65,30 @@ export function validatedBluebellBackup(date,backupDirectory='data/bluebell',mac
   if(keys.size>1)throw Error('Bluebell: conflicting validated backups');
   return backups[0]||null;
 }
+export function selectBluebellPost(captures, date, now = new Date()) {
+  const menus = new Map();
+  for (const capture of captures) {
+    // Older captures stored each post caption alongside its attached photos.
+    const candidates = (capture.candidates || []).filter(c => ['posts', 'page', 'mobile'].includes(c.source));
+    for (const post of [...(capture.posts || []), ...candidates]) {
+      if (!post.caption) continue;
+      try {
+        const link = new URL(post.href || BLUEBELL_SOURCE_URL, BLUEBELL_SOURCE_URL);
+        if (link.origin !== 'https://www.facebook.com' && link.origin !== 'https://m.facebook.com') continue;
+        const postId = link.pathname.match(/^\/pivarenbluebell\/posts\/([a-zA-Z0-9]+)\/?$/)?.[1] ||
+          link.searchParams.get('set')?.match(/^pcb\.(\d+)$/)?.[1];
+        const menu = bluebellPostMenu({kind: 'facebook-post', url: postId ? BLUEBELL_SOURCE_URL + 'posts/' + postId + '/' : BLUEBELL_SOURCE_URL,
+          ownerUrl: post.ownerUrl, identityText: post.identityText, capturedAt: post.capturedAt || capture.capturedAt,
+          text: post.caption}, date, now);
+        const key = JSON.stringify([menu.validFrom, menu.validTo, menu.mains]);
+        if (!menus.has(key) || postId) menus.set(key, menu);
+      } catch { /* Only complete, dated posts by the pub qualify. */ }
+    }
+  }
+  if (menus.size > 1) throw Error('Bluebell: conflicting current Facebook posts');
+  return menus.values().next().value || null;
+}
+
 export function collectBluebell(directory,date,backupDirectory='data/bluebell') {
   const meta=JSON.parse(fs.readFileSync(path.join(directory,'metadata.json'),'utf8')), accepted=[],observed=[],failures=[];
   const backup=validatedBluebellBackup(date,backupDirectory),backups=backup?[backup]:[];
