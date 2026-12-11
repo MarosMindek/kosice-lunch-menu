@@ -1,39 +1,49 @@
 {
-  "date": "2026-12-10",
-  "capturedAt": "2026-12-10T20:53:00.829Z",
+  "date": "2026-12-11",
+  "capturedAt": "2026-12-11T21:59:54.116Z",
   "status": "needs_visual_review",
   "selected": null,
   "candidates": [],
   "rejected": [
     {
       "file": "gallery-01.jpg",
-      "href": "https://www.facebook.com/photo/?fbid=1004694561156883&set=a.877125697247104",
+      "href": "https://www.facebook.com/photo/?fbid=1916058283353835&set=pcb.1916058380020492&__cft__[0]=AZhtcuaaP3ToD_vVRpsJXMD05r_F5BynFpeLi_OxefTh-gATicEPD8b7zYGseIUKBQ3UQY7rk7v9ZTrlrlo_gHi2hobFUHN8wN4D0pjBOsW8cRguc79KYYCUdnQNmiy2mHsvYClb2Mz_SNeWE_f2EjJzfzMO7o1BzazifXl6rHJ7J2hOieeiO7qgBtg&__tn__=*b0H-R",
       "reason": "ambiguous_or_missing_image_dates, ambiguous_or_missing_image_dates"
     },
     {
       "file": "gallery-02.jpg",
-      "href": "",
+      "href": "https://www.facebook.com/photo/?fbid=1916058286687168&set=pcb.1916058380020492&__cft__[0]=AZhtcuaaP3ToD_vVRpsJXMD05r_F5BynFpeLi_OxefTh-gATicEPD8b7zYGseIUKBQ3UQY7rk7v9ZTrlrlo_gHi2hobFUHN8wN4D0pjBOsW8cRguc79KYYCUdnQNmiy2mHsvYClb2Mz_SNeWE_f2EjJzfzMO7o1BzazifXl6rHJ7J2hOieeiO7qgBtg&__tn__=*b1H-R",
       "reason": "ambiguous_or_missing_image_dates, ambiguous_or_missing_image_dates"
     },
     {
       "file": "gallery-03.jpg",
+      "href": "https://www.facebook.com/photo/?fbid=1004694561156883&set=a.877125697247104",
+      "reason": "ambiguous_or_missing_image_dates, ambiguous_or_missing_image_dates"
+    },
+    {
+      "file": "gallery-04.jpg",
+      "href": "",
+      "reason": "ambiguous_or_missing_image_dates, ambiguous_or_missing_image_dates"
+    },
+    {
+      "file": "gallery-05.jpg",
       "href": "https://www.facebook.com/111610103916447?ref=embed_page",
       "reason": "ambiguous_or_missing_image_dates, missing_or_duplicate_special-2"
     },
     {
-      "file": "gallery-04.jpg",
+      "file": "gallery-06.jpg",
       "href": "https://www.facebook.com/111610103916447?ref=embed_page",
       "reason": "expired_or_future_image, expired_or_future_image"
     }
   ],
   "reviewCandidates": [
     {
-      "imageFile": "gallery-03.jpg",
+      "imageFile": "gallery-05.jpg",
       "href": "https://www.facebook.com/111610103916447?ref=embed_page",
       "ownerUrl": "https://www.facebook.com/pivarenbluebell/",
-      "identityText": "Facebook\nPiváreň BlueBell\n2,9 tis. followers\n�unikátna piváreň v centre Košíc� �tradičná kuchyňa v netradičnej podobe� �premiérovo Maso Klouda na východe SR� �rýchla donáška denne 11:00-20:45�\nPiváreň\n·\n€€€\n·\n+421 910 613 000\nFollow\nPiváreň BlueBell\n8h\nKonfitované kačacie stehno, ktoré nájdete v našej týždennej ponuke sme zaradili aj do Á La Carte 🍗 Kačacie stehno je servírované na dusenej červenej kapuste so zemiakovými lokšami na masle od nášho Head Chefa Martin Lazur 👌🏻 Tešíme sa na vašu návštevu !\n0\n0\n0\nPiváreň BlueBell\n3d\nTýždňová obedová ponuka od 7.12.2026 do 11.12.2026 ❇️ BIZNIS MENU ➡️ Konfitované Kačacie Stehno s Dusenou Červenou Kapustou / Zemiakové Lokše Opečené na Masle ❇️ TRADIČNÉ MENU ➡️ Bravčová Sekaná s Vajíčkom a Šošovicovým Prívarkom / Barčiansky Chlieb ❇️ ŠPECIÁL MENU 1 ➡️ Kurací Stroganov s Basmati Ryžou a Domácimi Hranolkami ❇️ ŠPECIÁL MENU 2 ➡️ Hovädzie Mäsové Guľky s Paradajkovou Omáčkou / Zemiaková Kaša ❇️ Každý deň od 11:00-14:00 ❇️ ➡️ Objednávky cez Bolt Food Slovensko 🇸🇰 alebo osobne na Bočnej 6 v Košiciach ☎️ +421 910 613 000 ☎️ Tešíme sa na Vás a Prajeme Dobrú Chuť 😊\n5\n0\n0\nPiváreň BlueBell\n3d\n0\n0\n0\nPiváreň BlueBell\nDec 1\n1\n0\n0\nPiváreň BlueBell\nNov 30\n0\n0\n0\nSee more on Facebook",
+      "identityText": "Facebook\nPiváreň BlueBell\n2,9 tis. followers\n�unikátna piváreň v centre Košíc� �tradičná kuchyňa v netradičnej podobe� �premiérovo Maso Klouda na východe SR� �rýchla donáška denne 11:00-20:45�\nPiváreň\n·\n€€€\n·\n+421 910 613 000\nFollow\nPiváreň BlueBell\n1d\nKonfitované kačacie stehno, ktoré nájdete v našej týždennej ponuke sme zaradili aj do Á La Carte 🍗 Kačacie stehno je servírované na dusenej červenej kapuste so zemiakovými lokšami na masle od nášho Head Chefa Martin Lazur 👌🏻 Tešíme sa na vašu návštevu !\n0\n0\n0\nPiváreň BlueBell\n4d\nTýždňová obedová ponuka od 7.12.2026 do 11.12.2026 ❇️ BIZNIS MENU ➡️ Konfitované Kačacie Stehno s Dusenou Červenou Kapustou / Zemiakové Lokše Opečené na Masle ❇️ TRADIČNÉ MENU ➡️ Bravčová Sekaná s Vajíčkom a Šošovicovým Prívarkom / Barčiansky Chlieb ❇️ ŠPECIÁL MENU 1 ➡️ Kurací Stroganov s Basmati Ryžou a Domácimi Hranolkami ❇️ ŠPECIÁL MENU 2 ➡️ Hovädzie Mäsové Guľky s Paradajkovou Omáčkou / Zemiaková Kaša ❇️ Každý deň od 11:00-14:00 ❇️ ➡️ Objednávky cez Bolt Food Slovensko 🇸🇰 alebo osobne na Bočnej 6 v Košiciach ☎️ +421 910 613 000 ☎️ Tešíme sa na Vás a Prajeme Dobrú Chuť 😊\n5\n0\n0\nPiváreň BlueBell\n4d\n0\n0\n0\nPiváreň BlueBell\nDec 1\n1\n0\n0\nPiváreň BlueBell\nNov 30\n0\n0\n0\nSee more on Facebook",
       "imageSha256": "5a690a8fbbd0f9c40abff1421aa149e9e3c4571eb1864bb34b9bf3304b8343e3",
-      "capturedAt": "2026-12-10T20:53:00.724Z",
+      "capturedAt": "2026-12-11T21:59:53.976Z",
       "needsVisualReview": true,
       "reason": "ambiguous_or_missing_image_dates, missing_or_duplicate_special-2",
       "ocrByMode": {
