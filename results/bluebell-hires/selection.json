@@ -1,54 +1,166 @@
 {
-  "date": "2026-12-11",
-  "capturedAt": "2026-12-11T21:59:54.116Z",
+  "date": "2026-12-14",
+  "capturedAt": "2026-12-14T10:24:54.098Z",
   "status": "needs_visual_review",
-  "selected": null,
-  "candidates": [],
+  "selected": {
+    "id": "bluebell",
+    "source": {
+      "kind": "image-ocr",
+      "url": "https://www.facebook.com/photo/?fbid=1920651242894539&set=a.877992830493724&__cft__[0]=AZiSjAw_qMmcTceLRmw9g4f13Fmp1xRjEjNcJfD-l4um_T688u2xueHL6QCqbrPMKSKkLyGd76cVblPbo4miMYu6r4jShie1PtAAe8kCTKZOWK7VEAv0gjykwX7td0hj20uIW6GjkA-I_HkI6B5Dk5b4j8fFyeEXzk2nvPmfButQjgcbXIFbu3uoBR8&__tn__=EH-R",
+      "ownerUrl": "https://www.facebook.com/pivarenbluebell/",
+      "identityText": "Piváreň BlueBell | Kosice | Facebook\nPrihlásiť sa\nZabudli ste údaje k účtu?\nPiváreň BlueBell \nsledovatelia: 2,9 tis. • Sledované: 2\nViac\nPríspevky\nInformácie\nReels\nFotky\nÚvod\n�unikátna piváreň v centre Košíc�\n�tradičná kuchyňa v netradičnej podobe�\n�premiérovo Maso Klouda na východe SR�\n�rýchla donáška denne 11:00-20:45�\nStránka · Piváreň\nHlavná 22, Kosice, Slovakia\n+421 910 613 000\nTeraz otvorené\nJedenie v reštaurácii · Sedenie vonku · Vyzdvihnutie v obchode\nCenová kategória · $$$\n82 % odporúča (23 recenzií)﻿\nFotky\nZobraziť všetky fotky\nOchrana súkromia\n \n · Ochrana súkromia v súvislosti so zdravím spotrebiteľov\n \n · Podmienky\n \n · Reklama\n \n · Vaša voľba \n \n · Cookies\n \n · Viac\nPiváreň BlueBell je na mieste Piváreň BlueBell.\n4 h, pred 4 hodinami\npondelok 14. decembra 2026 o 7:18\n4 h\n \n·\nKosice, Košický kraj, Slovensko\n \n·\nPáči sa mi to\nKomentár\nPrihláste sa alebo sa zaregistrujte, aby ste sa spojili so svojimi priateľmi, rodinou a ľuďmi, ktorých poznáte.\nPrihlásiť sa\nalebo\nVytvoriť nový účet",
+      "capturedAt": "2026-12-14T10:24:53.938Z",
+      "imageSha256": "d36727b8e908f1765f0b3a134217be2953a6dbfb883d1f62e936eb140b7035cd",
+      "text": "SU a — »\n\n“Dy od 14.12.2026 do 18.12.2026 Vpivárni kmenu\nBLUEBELL od 11:00 do 14:00 džbán vody\n—PIvARER— sditronom\n\nPOLIEVKY Sole\n0,331 Kurací Vývar 139 2,00€ |\n0,331 Podľa Dennej Ponuky 2,00€\n0,331 Polievka Samostatne 3,50€\nBIZNIS MENU | 10,90€\nGrilovaná Sous Vide Bravčová Panenka s Demi Glace Omáčkou a Pečenými Baby Zemiakmi 180/300g 7\nTRADIČNÉ MENU | 8,90€\nBryndzové Pirohy s Opečenou Slaninou a Cibuľou / Kyslá Smotana / Pažítka 480g 137\nŠPECIÁL MENU 1 | 8,90€\nKurací Stroganov s Basmati Ryžou a Zemiakovými Hranolkami 180/120/120g 7,10\nŠPECIÁL MENU 2 | 8,90€\nPečené Kuracie Stehno s Dusenou Ryžou / Ovocný Kompót. 250/250/509 7\nOSOBNÝ ODBER: + 421910 613 000\n",
+      "dateText": "14.12.2026 do 18.12.2026",
+      "validFrom": "2026-12-14",
+      "validTo": "2026-12-18"
+    },
+    "soups": [
+      {
+        "name": "Kurací Vývar 139",
+        "price": 2,
+        "sourceText": "0,331 Kurací Vývar 139 2,00€ |"
+      },
+      {
+        "name": "Podľa Dennej Ponuky",
+        "price": 2,
+        "sourceText": "0,331 Podľa Dennej Ponuky 2,00€"
+      },
+      {
+        "name": "Polievka Samostatne",
+        "price": 3.5,
+        "sourceText": "0,331 Polievka Samostatne 3,50€"
+      }
+    ],
+    "mains": [
+      {
+        "category": "biznis",
+        "name": "Grilovaná Sous Vide Bravčová Panenka s Demi Glace Omáčkou a Pečenými Baby Zemiakmi",
+        "price": 10.9,
+        "sourceText": "BIZNIS MENU | 10,90€\nGrilovaná Sous Vide Bravčová Panenka s Demi Glace Omáčkou a Pečenými Baby Zemiakmi 180/300g 7"
+      },
+      {
+        "category": "tradicne",
+        "name": "Bryndzové Pirohy s Opečenou Slaninou a Cibuľou / Kyslá Smotana / Pažítka",
+        "price": 8.9,
+        "sourceText": "TRADIČNÉ MENU | 8,90€\nBryndzové Pirohy s Opečenou Slaninou a Cibuľou / Kyslá Smotana / Pažítka 480g 137"
+      },
+      {
+        "category": "special-1",
+        "name": "Kurací Stroganov s Basmati Ryžou a Zemiakovými Hranolkami",
+        "price": 8.9,
+        "sourceText": "ŠPECIÁL MENU 1 | 8,90€\nKurací Stroganov s Basmati Ryžou a Zemiakovými Hranolkami 180/120/120g 7,10"
+      },
+      {
+        "category": "special-2",
+        "name": "Pečené Kuracie Stehno s Dusenou Ryžou / Ovocný Kompót. 250/250/509 7",
+        "price": 8.9,
+        "sourceText": "ŠPECIÁL MENU 2 | 8,90€\nPečené Kuracie Stehno s Dusenou Ryžou / Ovocný Kompót. 250/250/509 7"
+      }
+    ],
+    "reviewedComplete": false,
+    "needsVisualReview": true,
+    "imageFile": "gallery-03.jpg"
+  },
+  "candidates": [
+    {
+      "id": "bluebell",
+      "source": {
+        "kind": "image-ocr",
+        "url": "https://www.facebook.com/photo/?fbid=1920651242894539&set=a.877992830493724&__cft__[0]=AZiSjAw_qMmcTceLRmw9g4f13Fmp1xRjEjNcJfD-l4um_T688u2xueHL6QCqbrPMKSKkLyGd76cVblPbo4miMYu6r4jShie1PtAAe8kCTKZOWK7VEAv0gjykwX7td0hj20uIW6GjkA-I_HkI6B5Dk5b4j8fFyeEXzk2nvPmfButQjgcbXIFbu3uoBR8&__tn__=EH-R",
+        "ownerUrl": "https://www.facebook.com/pivarenbluebell/",
+        "identityText": "Piváreň BlueBell | Kosice | Facebook\nPrihlásiť sa\nZabudli ste údaje k účtu?\nPiváreň BlueBell \nsledovatelia: 2,9 tis. • Sledované: 2\nViac\nPríspevky\nInformácie\nReels\nFotky\nÚvod\n�unikátna piváreň v centre Košíc�\n�tradičná kuchyňa v netradičnej podobe�\n�premiérovo Maso Klouda na východe SR�\n�rýchla donáška denne 11:00-20:45�\nStránka · Piváreň\nHlavná 22, Kosice, Slovakia\n+421 910 613 000\nTeraz otvorené\nJedenie v reštaurácii · Sedenie vonku · Vyzdvihnutie v obchode\nCenová kategória · $$$\n82 % odporúča (23 recenzií)﻿\nFotky\nZobraziť všetky fotky\nOchrana súkromia\n \n · Ochrana súkromia v súvislosti so zdravím spotrebiteľov\n \n · Podmienky\n \n · Reklama\n \n · Vaša voľba \n \n · Cookies\n \n · Viac\nPiváreň BlueBell je na mieste Piváreň BlueBell.\n4 h, pred 4 hodinami\npondelok 14. decembra 2026 o 7:18\n4 h\n \n·\nKosice, Košický kraj, Slovensko\n \n·\nPáči sa mi to\nKomentár\nPrihláste sa alebo sa zaregistrujte, aby ste sa spojili so svojimi priateľmi, rodinou a ľuďmi, ktorých poznáte.\nPrihlásiť sa\nalebo\nVytvoriť nový účet",
+        "capturedAt": "2026-12-14T10:24:53.938Z",
+        "imageSha256": "d36727b8e908f1765f0b3a134217be2953a6dbfb883d1f62e936eb140b7035cd",
+        "text": "SU a — »\n\n“Dy od 14.12.2026 do 18.12.2026 Vpivárni kmenu\nBLUEBELL od 11:00 do 14:00 džbán vody\n—PIvARER— sditronom\n\nPOLIEVKY Sole\n0,331 Kurací Vývar 139 2,00€ |\n0,331 Podľa Dennej Ponuky 2,00€\n0,331 Polievka Samostatne 3,50€\nBIZNIS MENU | 10,90€\nGrilovaná Sous Vide Bravčová Panenka s Demi Glace Omáčkou a Pečenými Baby Zemiakmi 180/300g 7\nTRADIČNÉ MENU | 8,90€\nBryndzové Pirohy s Opečenou Slaninou a Cibuľou / Kyslá Smotana / Pažítka 480g 137\nŠPECIÁL MENU 1 | 8,90€\nKurací Stroganov s Basmati Ryžou a Zemiakovými Hranolkami 180/120/120g 7,10\nŠPECIÁL MENU 2 | 8,90€\nPečené Kuracie Stehno s Dusenou Ryžou / Ovocný Kompót. 250/250/509 7\nOSOBNÝ ODBER: + 421910 613 000\n",
+        "dateText": "14.12.2026 do 18.12.2026",
+        "validFrom": "2026-12-14",
+        "validTo": "2026-12-18"
+      },
+      "soups": [
+        {
+          "name": "Kurací Vývar 139",
+          "price": 2,
+          "sourceText": "0,331 Kurací Vývar 139 2,00€ |"
+        },
+        {
+          "name": "Podľa Dennej Ponuky",
+          "price": 2,
+          "sourceText": "0,331 Podľa Dennej Ponuky 2,00€"
+        },
+        {
+          "name": "Polievka Samostatne",
+          "price": 3.5,
+          "sourceText": "0,331 Polievka Samostatne 3,50€"
+        }
+      ],
+      "mains": [
+        {
+          "category": "biznis",
+          "name": "Grilovaná Sous Vide Bravčová Panenka s Demi Glace Omáčkou a Pečenými Baby Zemiakmi",
+          "price": 10.9,
+          "sourceText": "BIZNIS MENU | 10,90€\nGrilovaná Sous Vide Bravčová Panenka s Demi Glace Omáčkou a Pečenými Baby Zemiakmi 180/300g 7"
+        },
+        {
+          "category": "tradicne",
+          "name": "Bryndzové Pirohy s Opečenou Slaninou a Cibuľou / Kyslá Smotana / Pažítka",
+          "price": 8.9,
+          "sourceText": "TRADIČNÉ MENU | 8,90€\nBryndzové Pirohy s Opečenou Slaninou a Cibuľou / Kyslá Smotana / Pažítka 480g 137"
+        },
+        {
+          "category": "special-1",
+          "name": "Kurací Stroganov s Basmati Ryžou a Zemiakovými Hranolkami",
+          "price": 8.9,
+          "sourceText": "ŠPECIÁL MENU 1 | 8,90€\nKurací Stroganov s Basmati Ryžou a Zemiakovými Hranolkami 180/120/120g 7,10"
+        },
+        {
+          "category": "special-2",
+          "name": "Pečené Kuracie Stehno s Dusenou Ryžou / Ovocný Kompót. 250/250/509 7",
+          "price": 8.9,
+          "sourceText": "ŠPECIÁL MENU 2 | 8,90€\nPečené Kuracie Stehno s Dusenou Ryžou / Ovocný Kompót. 250/250/509 7"
+        }
+      ],
+      "reviewedComplete": false,
+      "needsVisualReview": true,
+      "imageFile": "gallery-03.jpg"
+    }
+  ],
   "rejected": [
     {
       "file": "gallery-01.jpg",
-      "href": "https://www.facebook.com/photo/?fbid=1916058283353835&set=pcb.1916058380020492&__cft__[0]=AZhtcuaaP3ToD_vVRpsJXMD05r_F5BynFpeLi_OxefTh-gATicEPD8b7zYGseIUKBQ3UQY7rk7v9ZTrlrlo_gHi2hobFUHN8wN4D0pjBOsW8cRguc79KYYCUdnQNmiy2mHsvYClb2Mz_SNeWE_f2EjJzfzMO7o1BzazifXl6rHJ7J2hOieeiO7qgBtg&__tn__=*b0H-R",
-      "reason": "ambiguous_or_missing_image_dates, ambiguous_or_missing_image_dates"
-    },
-    {
-      "file": "gallery-02.jpg",
-      "href": "https://www.facebook.com/photo/?fbid=1916058286687168&set=pcb.1916058380020492&__cft__[0]=AZhtcuaaP3ToD_vVRpsJXMD05r_F5BynFpeLi_OxefTh-gATicEPD8b7zYGseIUKBQ3UQY7rk7v9ZTrlrlo_gHi2hobFUHN8wN4D0pjBOsW8cRguc79KYYCUdnQNmiy2mHsvYClb2Mz_SNeWE_f2EjJzfzMO7o1BzazifXl6rHJ7J2hOieeiO7qgBtg&__tn__=*b1H-R",
-      "reason": "ambiguous_or_missing_image_dates, ambiguous_or_missing_image_dates"
-    },
-    {
-      "file": "gallery-03.jpg",
       "href": "https://www.facebook.com/photo/?fbid=1004694561156883&set=a.877125697247104",
       "reason": "ambiguous_or_missing_image_dates, ambiguous_or_missing_image_dates"
     },
     {
-      "file": "gallery-04.jpg",
+      "file": "gallery-02.jpg",
       "href": "",
       "reason": "ambiguous_or_missing_image_dates, ambiguous_or_missing_image_dates"
     },
     {
-      "file": "gallery-05.jpg",
+      "file": "gallery-04.jpg",
       "href": "https://www.facebook.com/111610103916447?ref=embed_page",
       "reason": "ambiguous_or_missing_image_dates, missing_or_duplicate_special-2"
     },
     {
-      "file": "gallery-06.jpg",
+      "file": "gallery-05.jpg",
       "href": "https://www.facebook.com/111610103916447?ref=embed_page",
-      "reason": "expired_or_future_image, expired_or_future_image"
+      "reason": "ambiguous_or_missing_image_dates, expired_or_future_image"
     }
   ],
   "reviewCandidates": [
     {
-      "imageFile": "gallery-05.jpg",
+      "imageFile": "gallery-04.jpg",
       "href": "https://www.facebook.com/111610103916447?ref=embed_page",
       "ownerUrl": "https://www.facebook.com/pivarenbluebell/",
-      "identityText": "Facebook\nPiváreň BlueBell\n2,9 tis. followers\n�unikátna piváreň v centre Košíc� �tradičná kuchyňa v netradičnej podobe� �premiérovo Maso Klouda na východe SR� �rýchla donáška denne 11:00-20:45�\nPiváreň\n·\n€€€\n·\n+421 910 613 000\nFollow\nPiváreň BlueBell\n1d\nKonfitované kačacie stehno, ktoré nájdete v našej týždennej ponuke sme zaradili aj do Á La Carte 🍗 Kačacie stehno je servírované na dusenej červenej kapuste so zemiakovými lokšami na masle od nášho Head Chefa Martin Lazur 👌🏻 Tešíme sa na vašu návštevu !\n0\n0\n0\nPiváreň BlueBell\n4d\nTýždňová obedová ponuka od 7.12.2026 do 11.12.2026 ❇️ BIZNIS MENU ➡️ Konfitované Kačacie Stehno s Dusenou Červenou Kapustou / Zemiakové Lokše Opečené na Masle ❇️ TRADIČNÉ MENU ➡️ Bravčová Sekaná s Vajíčkom a Šošovicovým Prívarkom / Barčiansky Chlieb ❇️ ŠPECIÁL MENU 1 ➡️ Kurací Stroganov s Basmati Ryžou a Domácimi Hranolkami ❇️ ŠPECIÁL MENU 2 ➡️ Hovädzie Mäsové Guľky s Paradajkovou Omáčkou / Zemiaková Kaša ❇️ Každý deň od 11:00-14:00 ❇️ ➡️ Objednávky cez Bolt Food Slovensko 🇸🇰 alebo osobne na Bočnej 6 v Košiciach ☎️ +421 910 613 000 ☎️ Tešíme sa na Vás a Prajeme Dobrú Chuť 😊\n5\n0\n0\nPiváreň BlueBell\n4d\n0\n0\n0\nPiváreň BlueBell\nDec 1\n1\n0\n0\nPiváreň BlueBell\nNov 30\n0\n0\n0\nSee more on Facebook",
-      "imageSha256": "5a690a8fbbd0f9c40abff1421aa149e9e3c4571eb1864bb34b9bf3304b8343e3",
-      "capturedAt": "2026-12-11T21:59:53.976Z",
+      "identityText": "Facebook\nPiváreň BlueBell\n2,9 tis. followers\n�unikátna piváreň v centre Košíc� �tradičná kuchyňa v netradičnej podobe� �premiérovo Maso Klouda na východe SR� �rýchla donáška denne 11:00-20:45�\nPiváreň\n·\n€€€\n·\n+421 910 613 000\nFollow\nPiváreň BlueBell\n4h\n0\n0\n0\nPiváreň BlueBell\n3d\nKonfitované kačacie stehno, ktoré nájdete v našej týždennej ponuke sme zaradili aj do Á La Carte 🍗 Kačacie stehno je servírované na dusenej červenej kapuste so zemiakovými lokšami na masle od nášho Head Chefa Martin Lazur 👌🏻 Tešíme sa na vašu návštevu !\n0\n0\n0\nPiváreň BlueBell\n6d\nTýždňová obedová ponuka od 7.12.2026 do 11.12.2026 ❇️ BIZNIS MENU ➡️ Konfitované Kačacie Stehno s Dusenou Červenou Kapustou / Zemiakové Lokše Opečené na Masle ❇️ TRADIČNÉ MENU ➡️ Bravčová Sekaná s Vajíčkom a Šošovicovým Prívarkom / Barčiansky Chlieb ❇️ ŠPECIÁL MENU 1 ➡️ Kurací Stroganov s Basmati Ryžou a Domácimi Hranolkami ❇️ ŠPECIÁL MENU 2 ➡️ Hovädzie Mäsové Guľky s Paradajkovou Omáčkou / Zemiaková Kaša ❇️ Každý deň od 11:00-14:00 ❇️ ➡️ Objednávky cez Bolt Food Slovensko 🇸🇰 alebo osobne na Bočnej 6 v Košiciach ☎️ +421 910 613 000 ☎️ Tešíme sa na Vás a Prajeme Dobrú Chuť 😊\n5\n0\n0\nPiváreň BlueBell\nDec 7\n0\n0\n0\nPiváreň BlueBell\nDec 1\n1\n0\n0\nSee more on Facebook",
+      "imageSha256": "18fc6f460505b6fe194219d7b49c22f9338cd050ff4fc4bccddd4b4719f5630d",
+      "capturedAt": "2026-12-14T10:24:53.947Z",
       "needsVisualReview": true,
       "reason": "ambiguous_or_missing_image_dates, missing_or_duplicate_special-2",
       "ocrByMode": {
-        "6": "~ - ———\n«Dr 0d7.12.2026 4011122026 (AA\nUEBE od 1:00 do 1400, džbánvody\nBUEEELL : a\nPOLIEVKY RATS\n023 Kuri Vývar vv 2,00€\n035l Podľa Dennej Ponuky 2,00€\n0,33] Polievka Samostatne 3,50€.\nBIZNIS MENU | 12,90€\nKonfitované Kačacie Stehno s Dusenou Červenou Kapustou / Zemiakové Lokše Opečené na Masle\n250/200/1509 33x2 ,\nTRADIČNÉ MENU | 8,90€\nBravčová Sekaná sVajčkoma Šašoicovým Paom/ Bariansk Chlieb. 200/300/809 4\nŠPECIÁL MENU 18,90€\nKurací Stroganov s Basmati Ryžou a Zemiakovými Hranolkami 180/120/1209 >.\nŠPECIÁL MENU | 9,50€\nHovädzie Mäsové Guľky s Paradajkovou Omáčkou / Zemiaková Kaša 180/3009 >\nOSOBNÝ ODBER: +421310613000\n",
-        "11": "a\n\nTÝŽDENNÉ MENU\n\n0d7.12.2026 do 11.12.2026\n\nVyšvár krnenu\n\n4):\n\nod 1:00 do 140,\n\ndibánvody\n\nBLUEBELL\n\nrr\n\nsdtrónom\n\nGRÁTIS\n\nPOLIEVKY\n\n0351 Kurací Vývar v» 2,00€\n\n(0331 Fodľa Dennej Ponuky 2,00€\n\n0,51 Polievka Samostatne 3,50€\n\nBIZNIS MENU | 12,90€\n\nKonfitováné Kačacie Stehno s Dusenou Červenou Kapustou / Zemiakové Lokše Opečené ná Masle\n\n25020071509\n\nTRADIČNÉ MENU | 8,90€\n\nBačová Slaná Vajkoma Šokoorým Param / Banky Chleb 200/300/809 we\n\nSPECIAL MENU 1 [8,50€\n\nKurací Stroganov s BasmatiRyžoua Zemiakovými ranolkami. 180/120/120g\n\nŠPECIÁL MENU | 9,50€\n\nHorde Mäsové Guľky s Pradajkovou Omáčkou / Zemiaková aša: 180/3009\n\nOSOBNÝ ODBER: + 421\n\n10613 000,\n"
+        "6": "~ - ———\n«Dr 0d1412.2026 d016.122026— (AA\nUEBE od 1:00 do 14:00, džbánvody\nBUEEELL : rl\nPOLIEVKY canis\n0,31 Koral Vývar us 2,00€\n0,3l Podľa Denne Ponuky 2,00€\n033 Poeva Samosatne 3,50€\nBIZNIS MENU | 10,90€.\nGitlováná Sous Vide Bravčová Panenka s Demi Glace OŤmáčkou a Pečenými Baby Zemiakni_ 180/3004»\n:\nTRADIČNÉ MENU 8,90€\nBryndzové Pohy  Opečenou lninou a Obuou/ Kyslá Smotan/ Pala 480g\nŠPECIÁL MENU 1 [8,90€\nKurací Stroganov s Basmati Ryžou a Zemiakovými Hranolkami 180/120/1209 >\nŠPECIÁL MENU? | 8,90€.\nPečené Kuracie Stehno s Dusenou Ryžou / Ovocný Kompót. 250/250/50g :\nOSOBNÝ ODBER: +421310613000\n",
+        "11": "a\n\nTÝŽDENNÉ MENU\n\n0d 14.12.2026 do 18.12.2026\n\nVyšvár krnenu\n\n4):\n\nod 1:00 do 140\n\ndibánvody\n\nBLUEBELL\n\nrr\n\nsdtrónom\n\nGRÁTIS\n\nPOLIEVKY\n\n051 Kurací Vývar us 2,00€\n\n033l Podľa Dennej Ponuky 2,00€\n\n0331 Polievka Samostatne 3,50€\n\nBIZNIS MENU | 10,50€\n\nGtlovand Sous Vide Bravčová Panenka s Demi Glace Omáčkou a Pečenými Baby Zemiakni. 180/8009),\n\nTRADIČNÉ MENU 8,90€\n\nBryndzové Pirohy s Opečenou Slaninou a Obuľu / Kyslá Smotana/ Paka, 480g >\n\nSPECIAL MENU 18,90€.\n\nKurací Stroganov s Basmati RyZou a Zemiakovými Hranolkami 180/120/1209\n\nŠPECIÁL MENU? | 8,30€\n\nPečené Kuracie Stehno sDusenou Rýžou/ Ovocný Kompót, 250/250/50g\n\nOSOBNÝ ODBER: +421\n\n10613 000\n"
       }
     }
   ]
