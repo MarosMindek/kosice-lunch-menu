@@ -1,135 +1,7 @@
 {
   "date": "2026-12-14",
-  "capturedAt": "2026-12-14T09:53:43.335Z",
+  "capturedAt": "2026-12-14T10:21:47.199Z",
   "sources": {
-    "tahiti": {
-      "requestedUrl": "https://menu.andiamogroup.eu/chickin/denne-menu",
-      "capturedAt": "2026-12-14T09:04:19.047Z",
-      "lines": [
-        "Skočiť na hlavný obsah",
-        "Týždenné menu TAHITI SC AUPARK Košice 14.12-18.12.2026",
-        "Polievka 1",
-        "Slepačí vývar 1,9,12",
-        "0,33 l so zeleninou a domácimi rezancami",
-        "2.10 €",
-        "Polievka 2",
-        "Domáca kapustnica s údenou klobásou, sušenými lesnými hubami a slivkami",
-        "0,33 l",
-        "2.50 €",
-        "Tip šéfkuchára",
-        "Stroganov z pravej hovädzej sviečkovice 7,10",
-        "podávaný s restovanými hnedými šampiňónmi v smotanovej omáčke s domácimi hranolkami a ryžou.",
-        "Čakacia doba na tip šéfkuchára je 20 min. 180/200 g",
-        "19.90 €",
-        "Menu 1",
-        "Vyprážaná kuracia kapsa s fášou zo sušených paradajok 1,3,7",
-        "podávaná so steakovými hranolkami a jemnou omáčkou z kozieho syra 150/200 g",
-        "9.80 €",
-        "Menu 2",
-        "Marinovaná bravčová krkovička sous-vide 7,10",
-        "podávaná s horčicovou omáčkou z celozrnných semienok a pečenými rozmarínovými baby zemiakmi 150/200 g",
-        "9.80 €",
-        "Menu 3",
-        "Hovädzí guláš na červenom víne 1,3,7,9,12",
-        "podávaný s domácou parenou knedľou a chrumkavou viedenskou cibuľkou 150/160 g",
-        "9.80 €",
-        "Menu 4",
-        "Chrumkavé kuracie kúsky v sladkokyslej omáčke 6,11",
-        "podávané s kúskami šťavnatého ananásu, restovanou zeleninou, jarnou cibuľkou a jasmínovou ryžou 150/200 g",
-        "9.80 €",
-        "Menu 5",
-        "Čerstvé tagliatelle v krémovej omáčke zo štyroch druhov syra, blanšírovanou brokolicou, praženými mandľovými lupienkami a rukolou 1,3,7,8",
-        "350 g",
-        "9.80 €",
-        "k obedovému menu len za 2,80€"
-      ]
-    },
-    "cool-bowling-attempt-da712d6f24c2": {
-      "requestedUrl": "https://www.coolbowling.sk/denne-menu",
-      "capturedAt": "2026-12-14T09:50:10.453Z",
-      "lines": [
-        "Používame cookies",
-        "Súbory cookie a ďalšie technológie sledovania používame na zlepšenie vášho zážitku z prehliadania našich webových stránok, na to, aby sme vám zobrazovali prispôsobený obsah a cielené reklamy, na analýzu návštevnosti našich webových stránok a na pochopenie toho, odkiaľ naši návštevníci prichádzajú.",
-        "SÚHLASÍM",
-        "Odmietam",
-        "Zmeniť moje nastavenia",
-        "Bowling",
-        "Menu",
-        "Firemné akcie",
-        "Galéria",
-        "Kontakt",
-        "Rezervácia",
-        "Denné menu",
-        "Denné menu na tento týždeň",
-        "C O O L B OW L I N G Rezervácie reštaurácia – 0910 88 66 66, Rezervácie Bowling – 0904 64 48 88",
-        "0,25l Polievka z denného menu bez hlavného jedla.......2,00€ 0,33l Polievka z denného menu bez hlavného jedla...........                  2,50€",
-        "AKCIA K MENU: Espresso, Coca-Cola 0,33l, Coca-ColaZero 0,33l ........................................................................................                  1,50€",
-        "14.12.26 PONDELOK: 0,25l Slepačia s cestovinou a zeleninou /1,3,9/                  0,25l Kyselica                                                   /1,7/       1,70€",
-        "B.M.180g/150g Pečené údene bavorské koleno podávané s rascovými zemiakmi, chren, horčica, uhorka                 /B,7,10/       12,90€",
-        "1menu -150g/150g Kuracia znojemská pochúťka s prosciuttom podávaná s ryžou a hranolkami                                              /B/          8,30€",
-        "2menu -150g/150g Bravčový plátok na rasci podávaný s tarhoňou a kyslou uhorkou                                                                  /1/          8,60€",
-        "4menu -150g/150g HOK na maslovej zelenine podávaný so zemiakovou kašou                                                                           /B,4,7/   8,20€",
-        "5menu -350g Študentská pizza                                                                                                                                                               /1,3,7/   8,20€",
-        "6menu -350g Caesar šalát podávaný s hovädzím pastrami mäsom zdobený karamelizovanou cibuľkou                                 /1,3,7/   8,20€",
-        "7A DEZERT-150g Domáca ovocná žemľovka preliata sirupom zdobená čerstvou mätou                                                            /1,3,7/   4,00€",
-        "7B DEZERT-300g Domáca ovocná žemľovka preliata sirupom zdobená čerstvou mätou                                                            /1,3,7/   7,00€",
-        "8menu -150g/150g HOK na maslovej zelenine podávaný s grilovanou zeleninou                                                                     /B,4,7/     8,60€",
-        "15.12.26 UTOROK: 0,25l Slepačia s cestovinou a zeleninou /1,3,9/                      0,25l Zemiaková s paprikou                        /B/          1,70€",
-        "B.M.180g/150g Pečené údene bavorské koleno podávané s rascovými zemiakmi, chren, horčica, uhorka                 /B,7,10/    12,90€",
-        "1menu -150g/150g Bačovský rezeň v pivnom cestičku podávaný s varenými cibuľkovými zemiakmi                                   /1,3,7/     8,30€",
-        "3menu -150g/150g Hovädzie varené podávané v kôprovej omáčke s domácou knedľou                                                        /1,7/       8,60€",
-        "4Amenu -350g Paradajková kapusta podávaná so zeleninovými guľkami a chlebíkom                                                            /1,3/       8,20€",
-        "4Amenu -350g Paradajková kapusta podávaná s bravčovým karbonátkom a chlebíkom                                                         /1,3/       8,20€",
-        "5menu -350g Šampiňónová  pizza                                                                                                                                                     /1,7/       8,20€",
-        "6menu -350g Wrap s trhaným kačacím mäsom podávaný s hranolkami a mango chutney                                                    /1/          8,20€",
-        "7A DEZERT-150g Domáca ovocná žemľovka preliata sirupom zdobená čerstvou mätou                                                         /1,3,7/   4,00€",
-        "7B DEZERT-300g Domáca ovocná žemľovka preliata sirupom zdobená čerstvou mätou                                                         /1,3,7/   7,00€",
-        "8menu -150g/150g Bačovský rezeň v pivnom cestičku podávaný s kapustovým šalátikom                                                    /1,3,7/   8,60€",
-        "16.12.26 STREDA: 0,25l Slepačia s cestovinou a zeleninou /1,3,9/                          0,25l Hrášková s haluškami                 /1,3,7/     1,70€",
-        "B.M.180g/150g Pečené údene bavorské koleno podávané s rascovými zemiakmi, chren, horčica, uhorka               /B,7,10/   12,90€",
-        "1menu -150g/150g Prírodná kuracia kapsa podávaná s kantónskou ryžou                                                                            /B,3,7/      8,30€",
-        "2menu -150g/150g Bravčová sekaná podávaná so zemiakovou kašou                                                                                    /B,3,7/     8,60€",
-        "4Amenu -350g Cuketové rizoto zdobené hobľovaným parmezánom                                                                                        /B,7/       8,20€",
-        "4Bmenu -350g Cuketové rizoto podávané s kuracím mäskom zdobené hobľovaným parmezánom                                    /B,7/      8,20€",
-        "5menu -350g Quattro formaggi pizza                                                                                                                                             /1,7/       8,20€",
-        "6menu -350g Cestovinový zeleninový šalát podávaný s mix pečenou šunkou preliaty bazalkovým dressingom              /1/          8,20€",
-        "7A DEZERT-150g Domáca ovocná žemľovka preliata sirupom zdobená čerstvou mätou                                                       /1,3,7/   4,00€",
-        "7B DEZERT-300g Domáca ovocná žemľovka preliata sirupom zdobená čerstvou mätou                                                       /1,3,7/   7,00€",
-        "8menu -150g/150g Bravčová sekaná podávaná s varenou maslovou zeleninou                                                                    /B,3,7/   8,60€",
-        "17.12.26 ŠTVRTOK: 0,25l Slepačia s cestovinou a zeleninou /1,3,9/         0,25l Hovädzí vývar s fridátovými haluškami   /B,3/     1,70€",
-        "B.M.180g/150g Pečené údene bavorské koleno podávané s rascovými zemiakmi, chren, horčica, uhorka            /B,7,10/    12,90€",
-        "1menu -150g/150g Kurací steak s volským okom v slaninovej omáčke podávaný s hranolkami                                        /B,3/        8,30€",
-        "3menu -150g/150g Hovädzie kocky na koreňovej zelenine podávané s kolienkami                                                              /1/          8,60€",
-        "4menu -350g Francúzske zemiaky s kyslou uhorkou                                                                                                                    /1,3,7/   8,20€",
-        "5menu -350g Kuracia gyros pizza                                                                                                                                                    /1,7/       8,20€",
-        "6menu -350g Mix listový šalát podávaný s čerstvým ovocím a syrovou roládou preliaty mätovým sirupom                   /B,7/       8,20€",
-        "7A DEZERT-150g Domáca ovocná žemľovka preliata sirupom zdobená čerstvou mätou                                                      /1,3,7/   4,00€",
-        "7B DEZERT-300g Domáca ovocná žemľovka preliata sirupom zdobená čerstvou mätou                                                      /1,3,7/   7,00€",
-        "8menu - 150g/150g Kurací steak s volským okom v slaninovej omáčke podávaný s čínskym šalátikom                          /B,3,6/    8,60€",
-        "18.12.26 PIATOK: 0,25l Slepačia s cestovinou a zeleninou /1,3,9/                          0,25l Šošovicová na kyslo                    /1,7/       1,70€",
-        "B.M.180g/150g Pečené údene bavorské koleno podávané s rascovými zemiakmi, chren, horčica, uhorka           /B,7,10/     12,90€",
-        "1menu -150g/150g Kuracie stehno b.k. na spôsob bažanta podávané s dusenou ryžou                                                     /B/           8,30€",
-        "2menu -150g/150g Chrumkavý vyprážaný bravčový rezeň podávaný s domácim židovským šalátom                            /1,3,7/      8,60€",
-        "4Amenu -300g Špagety aglio  olio peperoncino podávané s pečeným tofu zdobené parmezánom                                   /1,7/       8,20€",
-        "4Bmenu -100g/250g Špagety aglio e olio peperoncino podávané s bravčovým mäsom zdobené parmezánom             /1,7/       8,20€",
-        "5menu -350g Picante pizza                                                                                                                                                               /1,7/       8,20€",
-        "6menu -350g Grécky šalát s kuracím špikovaným stakom podávaný s pizza rožkami preliaty ananásovým dressingom/1,7/       8,20€",
-        "7A DEZERT-150g Domáca ovocná žemľovka preliata sirupom zdobená čerstvou mätou                                                     /1,3,7/     4,00€",
-        "7B DEZERT-300g Domáca ovocná žemľovka preliata sirupom zdobená čerstvou mätou                                                      /1,3,7/    7,00€",
-        "8menu -150g/150g Chrumkavý vyprážaný bravčový rezeň podávaný s mrkvovým šalátikom                                            /1,3,7/     8,60€",
-        "Upozornenie: ZOZNAM ALERGÉNOV NÁJDETE V JEDÁLNOM LÍSTKU. VÁHA MÄSA JE UVEDENÁ V SUROVOM STAVE.",
-        "Zdieľať na",
-        "OD DARGOV ( 1.pp )",
-        "Štúrova 1, / vchod z Hlavnej ulice, oproti hotelu HILTON /",
-        "040 01 Košice",
-        "Piváreň |  0910 886 666",
-        "Bowling |  0904 644 888",
-        "coolbowling99@gmail.com",
-        "Tešíme sa na Vašu návštevu",
-        "BowlingDenné menuMenuFiremné akcieGalériaKontaktRezerváciaGDPRCookies",
-        "webdesign | webex.digital"
-      ]
-    },
     "cool-bowling": {
       "requestedUrl": "https://www.coolbowling.sk/denne-menu",
       "capturedAt": "2026-12-14T09:50:10.453Z",
@@ -216,9 +88,119 @@
         "webdesign | webex.digital"
       ]
     },
+    "tahiti": {
+      "requestedUrl": "https://menu.andiamogroup.eu/chickin/denne-menu",
+      "capturedAt": "2026-12-14T09:04:19.047Z",
+      "lines": [
+        "Skočiť na hlavný obsah",
+        "Týždenné menu TAHITI SC AUPARK Košice 14.12-18.12.2026",
+        "Polievka 1",
+        "Slepačí vývar 1,9,12",
+        "0,33 l so zeleninou a domácimi rezancami",
+        "2.10 €",
+        "Polievka 2",
+        "Domáca kapustnica s údenou klobásou, sušenými lesnými hubami a slivkami",
+        "0,33 l",
+        "2.50 €",
+        "Tip šéfkuchára",
+        "Stroganov z pravej hovädzej sviečkovice 7,10",
+        "podávaný s restovanými hnedými šampiňónmi v smotanovej omáčke s domácimi hranolkami a ryžou.",
+        "Čakacia doba na tip šéfkuchára je 20 min. 180/200 g",
+        "19.90 €",
+        "Menu 1",
+        "Vyprážaná kuracia kapsa s fášou zo sušených paradajok 1,3,7",
+        "podávaná so steakovými hranolkami a jemnou omáčkou z kozieho syra 150/200 g",
+        "9.80 €",
+        "Menu 2",
+        "Marinovaná bravčová krkovička sous-vide 7,10",
+        "podávaná s horčicovou omáčkou z celozrnných semienok a pečenými rozmarínovými baby zemiakmi 150/200 g",
+        "9.80 €",
+        "Menu 3",
+        "Hovädzí guláš na červenom víne 1,3,7,9,12",
+        "podávaný s domácou parenou knedľou a chrumkavou viedenskou cibuľkou 150/160 g",
+        "9.80 €",
+        "Menu 4",
+        "Chrumkavé kuracie kúsky v sladkokyslej omáčke 6,11",
+        "podávané s kúskami šťavnatého ananásu, restovanou zeleninou, jarnou cibuľkou a jasmínovou ryžou 150/200 g",
+        "9.80 €",
+        "Menu 5",
+        "Čerstvé tagliatelle v krémovej omáčke zo štyroch druhov syra, blanšírovanou brokolicou, praženými mandľovými lupienkami a rukolou 1,3,7,8",
+        "350 g",
+        "9.80 €",
+        "k obedovému menu len za 2,80€"
+      ]
+    },
+    "bluebell": {
+      "id": "bluebell",
+      "source": {
+        "kind": "verified-image",
+        "url": "https://www.facebook.com/photo/?fbid=1920651242894539&set=a.877992830493724",
+        "ownerUrl": "https://www.facebook.com/pivarenbluebell/",
+        "identityText": "Piváreň BlueBell | Kosice | Facebook",
+        "capturedAt": "2026-12-14T09:53:30.987Z",
+        "imageSha256": "d36727b8e908f1765f0b3a134217be2953a6dbfb883d1f62e936eb140b7035cd",
+        "text": "BLUEBELL PIVÁREŇ\nTÝŽDENNÉ MENU\nod 14.12.2026 do 18.12.2026\nod 11:00 do 14:00\nV pivárni k menu džbán vody s citrónom GRÁTIS\nPOLIEVKY\n0,33l Kurací Vývar 1,3,9 2,00€\n0,33l Podľa Dennej Ponuky 2,00€\n0,33l Polievka Samostatne 3,50€\nBIZNIS MENU | 10,90€\nGrilovaná Sous Vide Bravčová Panenka s Demi Glace Omáčkou a Pečenými Baby Zemiakmi 180/300g 7,9\nTRADIČNÉ MENU | 8,90€\nBryndzové Pirohy s Opečenou Slaninou a Cibuľou / Kyslá Smotana / Pažítka 480g 1,3,7\nŠPECIÁL MENU 1 | 8,90€\nKurací Stroganov s Basmati Ryžou a Zemiakovými Hranolkami 180/120/120g 7,10\nŠPECIÁL MENU 2 | 8,90€\nPečené Kuracie Stehno s Dusenou Ryžou / Ovocný Kompót 250/250/50g 7\nOSOBNÝ ODBER: + 421 910 613 000\nwww.pivarenbluebell.sk",
+        "dateText": "14.12.2026 do 18.12.2026",
+        "validFrom": "2026-12-14",
+        "validTo": "2026-12-18",
+        "verification": "visual-transcription",
+        "origin": "live-facebook-capture",
+        "originalFilename": "gallery-03.jpg",
+        "originalImage": "https://www.facebook.com/photo/?fbid=1920651242894539&set=a.877992830493724"
+      },
+      "soups": [
+        {
+          "name": "Kurací Vývar",
+          "price": 2,
+          "sourceText": "0,33l Kurací Vývar 1,3,9 2,00€"
+        },
+        {
+          "name": "Podľa Dennej Ponuky",
+          "price": 2,
+          "sourceText": "0,33l Podľa Dennej Ponuky 2,00€"
+        },
+        {
+          "name": "Polievka Samostatne",
+          "price": 3.5,
+          "sourceText": "0,33l Polievka Samostatne 3,50€"
+        }
+      ],
+      "mains": [
+        {
+          "category": "biznis",
+          "name": "Grilovaná Sous Vide Bravčová Panenka s Demi Glace Omáčkou a Pečenými Baby Zemiakmi",
+          "price": 10.9,
+          "sourceText": "BIZNIS MENU | 10,90€\nGrilovaná Sous Vide Bravčová Panenka s Demi Glace Omáčkou a Pečenými Baby Zemiakmi 180/300g 7,9",
+          "portion": "180/300g"
+        },
+        {
+          "category": "tradicne",
+          "name": "Bryndzové Pirohy s Opečenou Slaninou a Cibuľou / Kyslá Smotana / Pažítka",
+          "price": 8.9,
+          "sourceText": "TRADIČNÉ MENU | 8,90€\nBryndzové Pirohy s Opečenou Slaninou a Cibuľou / Kyslá Smotana / Pažítka 480g 1,3,7",
+          "portion": "480g"
+        },
+        {
+          "category": "special-1",
+          "name": "Kurací Stroganov s Basmati Ryžou a Zemiakovými Hranolkami",
+          "price": 8.9,
+          "sourceText": "ŠPECIÁL MENU 1 | 8,90€\nKurací Stroganov s Basmati Ryžou a Zemiakovými Hranolkami 180/120/120g 7,10",
+          "portion": "180/120/120g"
+        },
+        {
+          "category": "special-2",
+          "name": "Pečené Kuracie Stehno s Dusenou Ryžou / Ovocný Kompót",
+          "price": 8.9,
+          "sourceText": "ŠPECIÁL MENU 2 | 8,90€\nPečené Kuracie Stehno s Dusenou Ryžou / Ovocný Kompót 250/250/50g 7",
+          "portion": "250/250/50g"
+        }
+      ],
+      "reviewedComplete": true,
+      "needsVisualReview": false
+    },
     "kozlovna-attempt-ed88e8c9a24f": {
       "requestedUrl": "https://kozlovnakosice.sk/#obedove-menu",
-      "capturedAt": "2026-12-14T09:50:11.498Z",
+      "capturedAt": "2026-12-14T10:21:47.143Z",
       "lines": [
         "Preskočiť na hlavný obsah",
         "Zažite autentickú pivovú kultúru v Kozlovni",
@@ -1108,7 +1090,7 @@
     },
     "kozlovna": {
       "requestedUrl": "https://kozlovnakosice.sk/#obedove-menu",
-      "capturedAt": "2026-12-14T09:50:11.498Z",
+      "capturedAt": "2026-12-14T10:21:47.143Z",
       "lines": [
         "Preskočiť na hlavný obsah",
         "Zažite autentickú pivovú kultúru v Kozlovni",
@@ -1995,15 +1977,7 @@
         "kozlovnakosice@gmail.com",
         "© 2026 Kozlovňa Košice | Created by"
       ]
-    },
-    "bluebell-fallback": {
-      "url": "https://www.facebook.com/pivarenbluebell/"
     }
   },
-  "errors": [
-    {
-      "id": "bluebell",
-      "reason": "Bluebell: no current menu with agreeing OCR and sufficient confidence"
-    }
-  ]
+  "errors": []
 }
