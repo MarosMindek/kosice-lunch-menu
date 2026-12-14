@@ -1,15 +1,11 @@
 {
   "date": "2026-12-14",
-  "capturedAt": "2026-12-14T09:53:43.335Z",
+  "capturedAt": "2026-12-14T10:21:47.199Z",
   "validated": [
     "kozlovna",
     "cool-bowling",
-    "tahiti"
+    "tahiti",
+    "bluebell"
   ],
-  "errors": [
-    {
-      "id": "bluebell",
-      "reason": "Bluebell: no current menu with agreeing OCR and sufficient confidence"
-    }
-  ]
+  "errors": []
 }
