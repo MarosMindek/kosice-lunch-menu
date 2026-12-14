@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-14",
+  "capturedAt": "2026-12-14T09:07:45.308Z",
+  "validated": [
+    "kozlovna",
+    "tahiti"
+  ],
+  "errors": [
+    {
+      "id": "cool-bowling",
+      "attempt": 0,
+      "reason": "Cool Bowling: unparsed daily row: 7A DEZERT-150g Domáca ovocná žemľovka preliata sirupom zdobená čerstvou mätou                       "
+    },
+    {
+      "id": "cool-bowling",
+      "attempt": 1,
+      "reason": "Cool Bowling: unparsed daily row: 7A DEZERT-150g Domáca ovocná žemľovka preliata sirupom zdobená čerstvou mätou                       "
+    },
+    {
+      "id": "bluebell",
+      "reason": "Bluebell: no current menu with agreeing OCR and sufficient confidence"
+    }
+  ]
+}
