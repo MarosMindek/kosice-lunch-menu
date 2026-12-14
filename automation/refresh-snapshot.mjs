@@ -11,11 +11,11 @@ const bluebellReady=(r,date)=>complete(r)||
     r.validFrom<=date&&date<=r.validTo&&r.mains?.length>0&&r.mains.every(m=>m.name&&m.category))||(r?.unavailable===true&&r.source?.url===BLUEBELL_SOURCE_URL&&Object.keys(r.source).length===1&&[r.soups,r.mains,r.desserts,r.notes].every(items=>Array.isArray(items)&&items.length===0));
 const unwrap=r=>{if(r.isError)throw Error(JSON.stringify(r.structuredContent||r.content));let d=r.structuredContent;while(d?.structuredContent)d=d.structuredContent;return d?.result||d;};
 
-export async function refreshSnapshot({tools,date,emit=()=>{},pollMs=30000,maxPolls=40}) {
+export async function refreshSnapshot({tools,date,emit=()=>{},pollMs=30000,maxPolls=40,retryBluebell=false}) {
   if(!/^\d{4}-\d{2}-\d{2}$/.test(date))throw Error('An explicit service date is required');
   const call=async(name,args)=>unwrap(await tools[name](args));
   const get=async route=>JSON.parse((await call('mcp__codex_apps__github_fetch',{url:BASE+route})).content);
-  async function snapshot() {
+  async function snapshot({requireBluebellContent=false}={}) {
     const records={};
     for(const name of ['status.json','normalized-menu.json','email.json']) {
       const r=await tools.mcp__codex_apps__github_fetch_file({repository_full_name:REPO,path:`results/stable-menu/${date}/${name}`,ref:'main'});
@@ -28,10 +28,13 @@ export async function refreshSnapshot({tools,date,emit=()=>{},pollMs=30000,maxPo
     const status=records['status.json'],menu=records['normalized-menu.json'],email=records['email.json'];
     if(status.status!=='dry_run_validated'||status.date!==date||menu.date!==date||email.date!==date||email.subject!==`Obedové menu – Košice | ${date.split('-').reverse().join('.')}`)return null;
     if(!required(date).every(id=>menu.restaurants?.some(r=>r.id===id&&complete(r))))return null;
-    if(!bluebellReady(menu.restaurants?.find(r=>r.id==='bluebell'),date))return null;
+    const bluebell=menu.restaurants?.find(r=>r.id==='bluebell');
+    if(!bluebellReady(bluebell,date)|| (requireBluebellContent && bluebell.unavailable===true))return null;
     return {status:'snapshot_ready',date,path:`results/stable-menu/${date}`};
   }
-  const cached=await snapshot();if(cached)return cached;
+  // Only bypass a link-only snapshot on the initial check. After one
+  // acquisition attempt the official link remains an allowed last resort.
+  const cached=await snapshot({requireBluebellContent:retryBluebell});if(cached)return cached;
   // The connected GitHub reader exposes the runs collection, not workflow metadata.
   // Page through it so unrelated workflows do not hide the latest collector.
   let run;

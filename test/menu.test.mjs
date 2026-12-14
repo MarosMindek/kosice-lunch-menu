@@ -106,8 +106,8 @@ test('a BlueBell validation failure renders only its official source link and ke
   assert.deepEqual(fallback, { ...unavailableBluebell(), name: 'Piváreň BlueBell' });
   const message = renderEmail(input, options);
   assert.ok(message.html.includes(`href="${BLUEBELL_SOURCE_URL}"`));
-  assert.ok(message.html.includes('Aktuálne menu zatiaľ nie je dostupné'));
-  assert.ok(message.plain.includes(`Sledujte ho po zverejnení: ${BLUEBELL_SOURCE_URL}`));
+  assert.ok(message.html.includes('Aktuálne menu sa nepodarilo overiť'));
+  assert.ok(message.plain.includes(`Oficiálna stránka pivárne – ${BLUEBELL_SOURCE_URL}`));
   assert.ok(message.plain.includes('Kozlovňa Košice'));
   assert.ok(message.plain.includes('DNEŠNÝ VERDIKT'));
   assert.ok(!message.plain.includes(bluebell.mains[0].name));

@@ -23,7 +23,7 @@ export function parseBluebell(text, candidate, capturedAt, date = localDate()) {
     while (end < lines.length && !/^(?:biznis|tradicne|veggie|special)\s+menu|^osobny|^www\.|^bolt|^\+\s*421/i.test(fold(lines[end]))) end++;
     const dishLines = lines.slice(start + 1, end);
     if (dishLines.some(line => /€|\bmenu\b/i.test(line))) throw Error('unreadable_menu_boundary');
-    const name = dishLines.join(' ').replace(/\s+\d{2,3}(?:\s*\/\s*\d{2,3})*\s*g\b.*$/i, '').trim();
+    const name = dishLines.join(' ').replace(/\s+\d{2,3}(?:\s*\/\s*\d{2,3})*\s*g(?=\b|\d).*$/i, '').trim();
     if (name.length < 12) throw Error(`unreadable_meal_${category}`);
     return { category, name, price: moneyCents(price[1]) / 100, sourceText: lines.slice(start, end).join('\n') };
   });

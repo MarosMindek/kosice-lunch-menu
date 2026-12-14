@@ -37,6 +37,15 @@ test('complete snapshots, published Facebook dishes and link-only fallbacks are 
 test('in-progress collection is awaited without starting a competing attempt',async()=>{
   const f=fixture({active:true});assert.equal((await execute(f)).status,'snapshot_ready');assert.equal(f.reruns(),0);
 });
+test('a requested BlueBell retry refreshes only a link-only snapshot and accepts a persistent fallback once',async()=>{
+  for(const flags of [{bluebellUnavailable:true},{bluebellPost:true},{},{bluebellUnavailable:true,active:true}]) {
+    const f=fixture({ready:true,...flags});
+    const result=await refreshSnapshot({tools:f.tools,date,retryBluebell:true,pollMs:0,maxPolls:2});
+    assert.equal(result.status,'snapshot_ready');
+    assert.equal(f.reruns(),flags.bluebellUnavailable&&!flags.active?1:0);
+    assert.equal(result.runId,flags.bluebellUnavailable?99:undefined);
+  }
+});
 test('failed, obsolete or incomplete collection never reports a ready snapshot',async()=>{
   for(const flags of [{failed:true},{obsolete:true},{missingRestaurant:true},{bluebellUnavailable:true,invalidBluebellFallback:true}])await assert.rejects(execute(fixture(flags)),/failed|obsolete|complete same-day/);
 });

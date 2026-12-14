@@ -3,12 +3,19 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { parseBluebell } from '../bluebell-select.mjs';
 import { sha256, normalized, validateSource, dateRanges, BLUEBELL_SOURCE_URL, bluebellPostMenu } from './menu-contract.mjs';
-const publishedPortion=item=>item.sourceText.match(/(?:^|\s)(\d{2,3}(?:\s*\/\s*\d{2,3})*\s*g)\b/i)?.[1];
+const publishedPortion=item=>item.sourceText.match(/(?:^|\s)(\d{2,3}(?:\s*\/\s*\d{2,3})*\s*g)(?=\b|\d)/i)?.[1];
 
 export function cleanOCRMenu(menu) {
   const m=structuredClone(menu);
   for(const soup of m.soups) soup.name=soup.name.replace(/\s+[\d,]+\s*$/,'').trim();
-  for(const main of m.mains) {const portion=publishedPortion(main);if(portion)main.portion=portion;}
+  for(const main of m.mains) {
+    const portion=publishedPortion(main);
+    if(portion)main.portion=portion;
+    // A numeric weight left in the dish name (e.g. 250/250/509 instead
+    // of 250/250/50g) is an incomplete reading, even if repeated verbatim.
+    else if(/\s\d{2,3}(?:\s*\/\s*\d{2,4})+\b/.test(main.name))
+      throw Error('unreadable_portion_'+main.category);
+  }
   return m;
 }
 export function imageMenuKey(m) {
@@ -17,7 +24,7 @@ export function imageMenuKey(m) {
 export function agreeOCR(passes,candidate,date) {
   const groups=new Map();
   for(const pass of passes) {
-    if(pass.confidence<85 || !/^[a-f0-9]{64}$/.test(pass.inputSha256))continue;
+    if(!Number.isFinite(pass.confidence) || pass.confidence<85 || !/^[a-f0-9]{64}$/.test(pass.inputSha256))continue;
     try {
       const menu=cleanOCRMenu(parseBluebell(pass.text,candidate,candidate.capturedAt,date));
       // Completeness comes from the printed rows and agreeing readings, not a fixed soup count.
@@ -98,22 +105,23 @@ export function collectBluebell(directory,date,backupDirectory='data/bluebell') 
     if(!c.saved)continue;
     const file=path.join(directory,path.basename(c.saved.file));
     if(sha256(fs.readFileSync(file))!==c.imageSha256)throw Error('Bluebell image provenance mismatch');
-    const enhanced=path.join(out,path.parse(c.saved.file).name+'-enhanced.png');
     const passes=[];
-    for(const [image,psm,label] of [[file,6,'original-6'],[file,11,'original-11'],[enhanced,6,'enhanced-6']]) {
-      const base=path.join(out,path.parse(c.saved.file).name+'-'+label);
+    for(const [mode,psm] of [['original',6],['original',11],['enhanced',6],['inverse',6],['inverse-large',6]]) {
+      const stem=path.join(out,path.parse(c.saved.file).name+'-'+mode);
+      const image=mode==='original'?file:stem+'.png',base=stem+'-'+psm;
       try {
-        if(image===enhanced)execFileSync('python3',['scripts/ocr-preprocess.py',file,enhanced],{timeout:15000,stdio:'pipe'});
+        if(image!==file)execFileSync('python3',['scripts/ocr-preprocess.py',file,image,mode],{timeout:15000,stdio:'pipe'});
         execFileSync('tesseract',[image,base,'-l','slk+eng','--psm',String(psm),'txt','tsv'],{timeout:20000,stdio:'pipe'});
         const text=fs.readFileSync(base+'.txt','utf8'),confidence=ocrConfidence(fs.readFileSync(base+'.tsv','utf8'));
         passes.push({text,confidence,psm,inputSha256:sha256(fs.readFileSync(image))});
         if(confidence>=85)try{observed.push(cleanOCRMenu(parseBluebell(text,c,c.capturedAt,date)));}catch{}
         if(agreeOCR(passes,c,date))break;
-        if(label==='original-6') {
+        if(mode==='original' && psm===6) {
           const ranges=dateRanges(text),markers=[...normalized(text).matchAll(/biznismenu|tradicnemenu|veggiemenu|specialmenu/g)].length;
-          if(markers<3 || (ranges.length===1&&(ranges[0].to<date||ranges[0].from>date)))break;
+          if(ranges.length===1&&(ranges[0].to<date||ranges[0].from>date))break;
+          if(markers<3 && !ranges.length && !/tyzdennemenu|polievky/.test(normalized(text)))break;
         }
-      }catch{failures.push({file:c.saved.file,psm,reason:'ocr_failed'});}
+      }catch{failures.push({file:c.saved.file,mode,psm,reason:'ocr_failed'});}
     }
     const menu=agreeOCR(passes,c,date);if(menu)accepted.push(menu);
     diagnostics.push({candidate:c,passes,accepted:!!menu});
