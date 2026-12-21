@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-21",
+  "mode": "dry-run",
+  "startedAt": "2026-12-21T09:04:56.296Z",
+  "modelCalls": 0,
+  "mailSecretPresent": false,
+  "counts": [
+    {
+      "id": "kozlovna",
+      "soups": 2,
+      "mains": 4,
+      "desserts": 0
+    },
+    {
+      "id": "cool-bowling",
+      "soups": 2,
+      "mains": 7,
+      "desserts": 2
+    },
+    {
+      "id": "tahiti",
+      "soups": 2,
+      "mains": 6,
+      "desserts": 0
+    },
+    {
+      "id": "bluebell",
+      "soups": 0,
+      "mains": 0,
+      "desserts": 0
+    }
+  ],
+  "templateVersion": "kosice-lunch-email-v1",
+  "menuDigest": "7c53dbfb31ef1982ce1b619b2526114b7963d0f89b3c348223401b5dca6efb04",
+  "status": "dry_run_validated",
+  "finishedAt": "2026-12-21T09:08:30.804Z"
+}
