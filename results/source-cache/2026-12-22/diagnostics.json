@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-22",
+  "capturedAt": "2026-12-22T09:04:59.862Z",
+  "validated": [
+    "kozlovna",
+    "cool-bowling",
+    "tahiti",
+    "stara-sypka"
+  ],
+  "errors": [
+    {
+      "id": "bluebell",
+      "reason": "Bluebell: no current menu with agreeing OCR and sufficient confidence"
+    }
+  ]
+}
