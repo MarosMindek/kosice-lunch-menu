@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-23",
+  "capturedAt": "2026-12-23T09:03:50.959Z",
+  "validated": [
+    "kozlovna",
+    "tahiti",
+    "stara-sypka"
+  ],
+  "errors": [
+    {
+      "id": "cool-bowling",
+      "attempt": 0,
+      "reason": "Cool Bowling: no soup portions"
+    },
+    {
+      "id": "cool-bowling",
+      "attempt": 1,
+      "reason": "Cool Bowling: no soup portions"
+    },
+    {
+      "id": "bluebell",
+      "reason": "Bluebell: no current menu with agreeing OCR and sufficient confidence"
+    }
+  ]
+}
