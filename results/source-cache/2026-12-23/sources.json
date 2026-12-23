@@ -1,12 +1,21 @@
 {
   "date": "2026-12-23",
-  "capturedAt": "2026-12-23T09:03:50.959Z",
+  "capturedAt": "2026-12-23T12:18:41.321Z",
   "sources": {
     "kozlovna": {
       "requestedUrl": "https://kozlovnakosice.sk/#obedove-menu",
-      "capturedAt": "2026-12-23T09:02:03.832Z",
+      "capturedAt": "2026-12-23T12:15:07.588Z",
       "lines": [
         "Preskočiť na hlavný obsah",
+        "Ochrana osobných údajov",
+        "Všeobecné vyhlásenie",
+        "Kontakt",
+        "Obedové menu",
+        "Jedálny lístok",
+        "Nápojový lístok",
+        "Galéria",
+        "Rezervácia",
+        "SK",
         "Zažite autentickú pivovú kultúru v Kozlovni",
         "Kvalitné pivo a domáce jedlá každý deň – už od obeda",
         "Rezervácia",
@@ -871,9 +880,9 @@
     },
     "stara-sypka": {
       "requestedUrl": "https://www.starasypka.sk/sk/",
-      "capturedAt": "2026-12-23T09:02:04.126Z",
+      "capturedAt": "2026-12-23T12:15:07.746Z",
       "pdfText": "Stará sýpka\nD E N N É\nM E N U\n23.12.2026\nMINESTRONE\n(0,3L)(-)1,50€\nKAPUSTNICA\n(0,3L)(-) 3,90€\nPolievka\nŠpecialita\nDenná ponuka\nVYPRÁŽANÝ SYR S CHRUMKAVÝMI HRANOLKAMI A\nDOMÁCOU TATÁRSKOU OMÁČKOU (150/200G)(1,3,7,10)\n10,20 €\n1 – O B I L N I N Y O B S A H U J Ú C E L E P O K , 2 - K Ô R O V C E , 3 - V A J C I A , 4 - R Y B Y , 5 - A R A Š I D Y ,\n6 - S Ó J O V É Z R N Á , 7 - M L I E K O , 8 - O R E C H Y , 9 - Z E L E R , 1 0 - H O R Č I C A , 1 1 – S E Z A M\nP R I B A L E N Í J E D Á L N A P O Ž I A D A N I E Z Á K A Z N Í K A Ú Č T U J E M E P O P L A T O K 0 , 5 0 €\nBRAVČOVÝ ČIERNOHORSKÝ REZEŇ Z PANENKY,\nPUČENÉ ZEMIAKY S CIBUĽKOU, DOMÁCA TATÁRSKA OMÁČKA\n(150/200 G)(1,3,7,10) 12,90€\nGRILOVANÉ KURACIE REZANCE NA OMÁČKE QUATRO FORMAGGI,\nDUSENÁ RYŽA, OPEKANÉ ZEMIAKY\n(150/100/100 G)(7)\n8,90 €\nMAĎARSKÝ GULÁŠ, DOMÁCI KYSNUTÝ KNEDLÍK\n(150/160 G)(1,3,7)\n9,20 €\nVYPRÁŽANÝ KARFIOL, VARENÉ ZEMIAKY S MASLOM, DOMÁCA\nTATÁRSKA OMÁČKA\n(150/200 G)(1,3,7,10)\n8,90 €\n\f",
-      "requestedPdfUrl": "https://www.starasypka.sk/media/object/canva_denne_menu_199.pdf?_menu=1798016524136"
+      "requestedPdfUrl": "https://www.starasypka.sk/media/object/canva_denne_menu_199.pdf?_menu=1798028107760"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "capturedAt": "2026-12-23T09:03:50.959Z",
+  "capturedAt": "2026-12-23T12:18:41.321Z",
   "validated": [
     "kozlovna",
     "tahiti",
@@ -10,12 +10,12 @@
     {
       "id": "cool-bowling",
       "attempt": 0,
-      "reason": "Cool Bowling: no soup portions"
+      "reason": "Missing or ambiguous current daily heading"
     },
     {
       "id": "cool-bowling",
       "attempt": 1,
-      "reason": "Cool Bowling: no soup portions"
+      "reason": "Missing or ambiguous current daily heading"
     },
     {
       "id": "bluebell",
