@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25",
-  "capturedAt": "2026-12-25T12:13:46.197Z",
+  "date": "2026-12-28",
+  "capturedAt": "2026-12-28T14:15:44.498Z",
   "status": "unavailable",
   "selected": null,
   "candidates": [],
@@ -22,16 +22,21 @@
     },
     {
       "file": "gallery-04.jpg",
-      "href": "https://www.facebook.com/photo/?fbid=1920651242894539&set=a.877992830493724&__cft__[0]=AZjfeKT-qNB_FDVwna-QJOVFg1sdm1z7Fbnqd_D9LXSrJoN7_6qLG7ImkouSeLJUuPP3Tlqr_Sr33ADw35cAO5-DyS2tQ4CaY_hNZG4xp0255uTJx59OEAXcaaPaqbVqyb0sCTregQmCYDqBzUuFD568_WvZqfK9QGyc1nm5Sa5b7QDS7qVgv8vWino&__tn__=EH-R",
-      "reason": "expired_or_future_image, expired_or_future_image"
+      "href": "https://www.facebook.com/photo/?fbid=1937344341225229&set=a.877992830493724&__cft__[0]=AZj54Dm9IU7zvGn3Tn2eqxi08RrpErW8JHyoGI-zFlIhpZgClkkdocM-4IfZZVwpcdaiEhqT_XAoYnHvXZZ63GzWoCaY9WAuAUAi7CK2jG5fU-E-xk6HkWz9SJw22Ou2FOPu9-92r8KfuZApFmF1TeLdRakBdi3_dgXf6TpoRZSCfm-CB1jyog65wdQ&__tn__=EH-R",
+      "reason": "missing_or_duplicate_biznis, missing_or_duplicate_biznis"
     },
     {
       "file": "gallery-05.jpg",
       "href": "https://www.facebook.com/111610103916447?ref=embed_page",
-      "reason": "ambiguous_or_missing_image_dates, ambiguous_or_missing_image_dates"
+      "reason": "ambiguous_or_missing_image_dates, missing_or_duplicate_biznis"
     },
     {
       "file": "gallery-06.jpg",
+      "href": "https://www.facebook.com/111610103916447?ref=embed_page",
+      "reason": "ambiguous_or_missing_image_dates, ambiguous_or_missing_image_dates"
+    },
+    {
+      "file": "gallery-07.jpg",
       "href": "https://www.facebook.com/111610103916447?ref=embed_page",
       "reason": "ambiguous_or_missing_image_dates, expired_or_future_image"
     }
