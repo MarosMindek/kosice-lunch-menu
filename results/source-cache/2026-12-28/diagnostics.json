@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-28",
+  "capturedAt": "2026-12-28T09:08:04.399Z",
+  "validated": [
+    "kozlovna",
+    "tahiti"
+  ],
+  "errors": [
+    {
+      "id": "cool-bowling",
+      "attempt": 0,
+      "reason": "Missing or ambiguous current daily heading"
+    },
+    {
+      "id": "cool-bowling",
+      "attempt": 1,
+      "reason": "Missing or ambiguous current daily heading"
+    },
+    {
+      "id": "bluebell",
+      "reason": "Bluebell: no current menu with agreeing OCR and sufficient confidence"
+    }
+  ]
+}
