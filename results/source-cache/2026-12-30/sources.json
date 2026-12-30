@@ -1,10 +1,10 @@
 {
   "date": "2026-12-30",
-  "capturedAt": "2026-12-30T09:03:15.295Z",
+  "capturedAt": "2026-12-30T12:51:03.174Z",
   "sources": {
     "kozlovna": {
       "requestedUrl": "https://kozlovnakosice.sk/#obedove-menu",
-      "capturedAt": "2026-12-30T08:59:39.841Z",
+      "capturedAt": "2026-12-30T12:47:24.244Z",
       "lines": [
         "Preskočiť na hlavný obsah",
         "Zažite autentickú pivovú kultúru v Kozlovni",
@@ -910,9 +910,9 @@
     },
     "stara-sypka": {
       "requestedUrl": "https://www.starasypka.sk/sk/",
-      "capturedAt": "2026-12-30T08:59:39.923Z",
+      "capturedAt": "2026-12-30T12:47:23.864Z",
       "pdfText": "Stará sýpka\nD E N N É\nM E N U\n30.12.2026\nPARADAJKOVÁ SO SYROM\n(0,3 L)(7)1,50€\nPolievka\nŠpecialita\nDenná ponuka\nVYPRÁŽANÝ SYR S CHRUMKAVÝMI HRANOLKAMI A\nDOMÁCOU TATÁRSKOU OMÁČKOU (150/200G)(1,3,7,10)\n10,20 €\n1 – O B I L N I N Y O B S A H U J Ú C E L E P O K , 2 - K Ô R O V C E , 3 - V A J C I A , 4 - R Y B Y , 5 - A R A Š I D Y ,\n6 - S Ó J O V É Z R N Á , 7 - M L I E K O , 8 - O R E C H Y , 9 - Z E L E R , 1 0 - H O R Č I C A , 1 1 – S E Z A M\nP R I B A L E N Í J E D Á L N A P O Ž I A D A N I E Z Á K A Z N Í K A Ú Č T U J E M E P O P L A T O K 0 , 5 0 €\nBRAVČOVÉ POĽOVNÍCKE SOTÉ Z PANENKY,RYŽA,RÖSTI\n(150/100/100 G)(1,7) 12,90€\nKURACIE PRSIA ORLICA,VARENÉ ZEMIAKY S MASLOM,ZELENINA\n(150/200 G)(1,3,7)\n8,90 €\nBRAVČOVÝ VRABEC NA DUSENEJ KYSLEJ KAPUSTE,\nDOMÁCI KYSNUTÝ KNEDLÍK\n(150/160 G)(1,7)\n9,50 €\nPENNE S GRILOVANOU ZELENINOU A PARMEZÁNOM\n(450 G)(1,3,7)\n8,20 €\n\f",
-      "requestedPdfUrl": "https://www.starasypka.sk/media/object/canva_denne_menu_201.pdf?_menu=1798621179932"
+      "requestedPdfUrl": "https://www.starasypka.sk/media/object/canva_denne_menu_201.pdf?_menu=1798634843876"
     }
   }
 }
