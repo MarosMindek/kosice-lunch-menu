@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "capturedAt": "2026-12-30T12:51:36.571Z",
+  "date": "2026-12-31",
+  "capturedAt": "2026-12-31T13:05:08.910Z",
   "status": "unavailable",
   "selected": null,
   "candidates": [],
@@ -22,21 +22,16 @@
     },
     {
       "file": "gallery-04.jpg",
-      "href": "https://www.facebook.com/photo/?fbid=1937344341225229&set=a.877992830493724&__cft__[0]=AZgju_LxnRfmSUMuVpZKtGBNARcD7u8ZEgy8IrnVgwaivhM0hAFRWpANVLltdgNYHdmQrYabNPZ8Qcf_5G0edOQyC4jL8nXFXXa4l0vxnwsR9-YbY6_SqXPPFwF1fMNd04AAkaEHyIDZ1D5PycrSjPQu43jc3Px6xiCSsVRQyJaMJLgQEu5fQUOEbqs&__tn__=EH-R",
-      "reason": "missing_or_duplicate_biznis, missing_or_duplicate_biznis"
+      "href": "https://www.facebook.com/111610103916447?ref=embed_page",
+      "reason": "ambiguous_or_missing_image_dates, expired_or_future_image"
     },
     {
       "file": "gallery-05.jpg",
       "href": "https://www.facebook.com/111610103916447?ref=embed_page",
-      "reason": "ambiguous_or_missing_image_dates, missing_or_duplicate_biznis"
-    },
-    {
-      "file": "gallery-06.jpg",
-      "href": "https://www.facebook.com/111610103916447?ref=embed_page",
       "reason": "ambiguous_or_missing_image_dates, ambiguous_or_missing_image_dates"
     },
     {
-      "file": "gallery-07.jpg",
+      "file": "gallery-06.jpg",
       "href": "https://www.facebook.com/111610103916447?ref=embed_page",
       "reason": "ambiguous_or_missing_image_dates, expired_or_future_image"
     }
